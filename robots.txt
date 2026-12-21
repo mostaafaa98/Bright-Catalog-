@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://bright-catalog-dusky.vercel.app/sitemap.xml
