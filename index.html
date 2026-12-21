@@ -450,13 +450,18 @@ function paintArWordmark(){
   if(segs.length < 2) return;
   segs.sort(function(a,b){ return a.l - b.l; });
   var cols = ["#d81b60","#1a2a6b","#f0a500","#d32f2f","#1e8e3e","#039be5"];
-  var stops = [];
+  if(getComputedStyle(el).direction === "rtl") cols = cols.slice(0, segs.length).reverse();
+  var pos = [];
   for(var k=0;k<segs.length;k++){
-    var start = (k === 0) ? 0 : (segs[k-1].r + segs[k].l) / 2;
-    var end = (k === segs.length-1) ? 100 : (segs[k].r + segs[k+1].l) / 2;
-    var c = cols[k % cols.length];
-    stops.push(c + " " + start.toFixed(2) + "%");
-    stops.push(c + " " + end.toFixed(2) + "%");
+    pos.push(k === 0 ? 0 : (segs[k-1].r + segs[k].l) / 2);
+  }
+  pos.push(100);
+  var stops = [];
+  for(var m=0;m<segs.length;m++){
+    var a = pos[m], b = pos[m+1], f = Math.min(1.6, (b - a) / 3);
+    var c = cols[m % cols.length];
+    stops.push(c + " " + (a + f).toFixed(2) + "%");
+    stops.push(c + " " + (b - f).toFixed(2) + "%");
   }
   el.style.backgroundImage = "linear-gradient(to right," + stops.join(",") + ")";
 }
