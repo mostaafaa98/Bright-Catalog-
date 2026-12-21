@@ -65,6 +65,7 @@ nav.main a:hover{color:var(--brand-d)}
 /* hero */
 .hero{padding:52px 0 0;text-align:center}
 .hero .wordmark{font-family:var(--disp);font-weight:600;font-size:clamp(50px,8.6vw,100px);line-height:1;display:flex;justify-content:center;gap:0}
+.hero .wordmark .ar{color:var(--brand-d);letter-spacing:0;line-height:1.15}
 .hero .wordmark .b{color:#d81b60}.hero .wordmark .r{color:#1a2a6b}.hero .wordmark .i{color:#f0a500}
 .hero .wordmark .g{color:#d32f2f}.hero .wordmark .h{color:#1e8e3e}.hero .wordmark .t{color:#039be5}
 .hero h1{font-family:var(--disp);font-weight:600;font-size:clamp(22px,3vw,34px);margin:22px auto 12px;max-width:760px;line-height:1.45}
@@ -381,7 +382,7 @@ function renderStatic(){
     if(s[k]) nodes[i].textContent = s[k];
   }
   document.getElementById("wordmark").innerHTML = lang === "ar"
-    ? '<span class="b">ب</span><span class="r">ر</span><span class="i">ا</span><span class="g">ي</span><span class="h">ت</span>'
+    ? '<span class="ar">برايت</span>'
     : '<span class="b">B</span><span class="r">r</span><span class="i">i</span><span class="g">g</span><span class="h">h</span><span class="t">t</span>';
   document.getElementById("langEn").classList.toggle("active", lang==="en");
   document.getElementById("langAr").classList.toggle("active", lang==="ar");
