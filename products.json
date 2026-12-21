@@ -853,21 +853,8 @@
     {
       "id": 2,
       "cat": "pearl",
-      "img": "images/fine-pearl-cotton.svg",
+      "img": "images/fine-pearl-cotton/009.svg",
       "imgs": [
-        "images/fine-pearl-cotton.svg",
-        {
-          "src": "images/fine-pearl-cotton/Color-Chart-1.svg",
-          "code": "Color Chart 1"
-        },
-        {
-          "src": "images/fine-pearl-cotton/Color-Chart-2.svg",
-          "code": "Color Chart 2"
-        },
-        {
-          "src": "images/fine-pearl-cotton/Color-Chart-3.svg",
-          "code": "Color Chart 3"
-        },
         {
           "src": "images/fine-pearl-cotton/009.svg",
           "code": "009"
@@ -1612,17 +1599,8 @@
     {
       "id": 3,
       "cat": "cottonish",
-      "img": "images/cottonish-plus.svg",
+      "img": "images/cottonish-plus/021.svg",
       "imgs": [
-        "images/cottonish-plus.svg",
-        {
-          "src": "images/cottonish-plus/Color-Chart-1.svg",
-          "code": "Color Chart 1"
-        },
-        {
-          "src": "images/cottonish-plus/Color-Chart-2.svg",
-          "code": "Color Chart 2"
-        },
         {
           "src": "images/cottonish-plus/021.svg",
           "code": "021"
@@ -1800,21 +1778,8 @@
     {
       "id": 4,
       "cat": "cottonish",
-      "img": "images/cottonish-super-plus.svg",
+      "img": "images/cottonish-super-plus/012.svg",
       "imgs": [
-        "images/cottonish-super-plus.svg",
-        {
-          "src": "images/cottonish-super-plus/Color-Chart-1.svg",
-          "code": "Color Chart 1"
-        },
-        {
-          "src": "images/cottonish-super-plus/Color-Chart-2.svg",
-          "code": "Color Chart 2"
-        },
-        {
-          "src": "images/cottonish-super-plus/Color-Chart-3.svg",
-          "code": "Color Chart 3"
-        },
         {
           "src": "images/cottonish-super-plus/012.svg",
           "code": "012"
@@ -2220,9 +2185,8 @@
     {
       "id": 5,
       "cat": "cottonish",
-      "img": "images/cottonish-variegated.svg",
+      "img": "images/cottonish-plus/J546.svg",
       "imgs": [
-        "images/cottonish-variegated.svg",
         {
           "src": "images/cottonish-plus/J546.svg",
           "code": "J546"
@@ -2400,17 +2364,8 @@
     {
       "id": 6,
       "cat": "crochet",
-      "img": "images/cotton-crochet.svg",
+      "img": "images/cotton-crochet/012.svg",
       "imgs": [
-        "images/cotton-crochet.svg",
-        {
-          "src": "images/cotton-crochet/Color-Chart-1.svg",
-          "code": "Color Chart 1"
-        },
-        {
-          "src": "images/cotton-crochet/Color-Chart-2.svg",
-          "code": "Color Chart 2"
-        },
         {
           "src": "images/cotton-crochet/012.svg",
           "code": "012"
@@ -3354,62 +3309,10 @@
       }
     },
     {
-      "id": 15,
-      "cat": "linen",
-      "img": "images/egyptian-linen/J001.svg",
-      "imgs": [
-        {
-          "src": "images/egyptian-linen/J001.svg",
-          "code": "J001"
-        }
-      ],
-      "en": {
-        "name": "Bright Burlap (Eglin) – Variegated (Janjah)",
-        "key": "100% Egyptian linen, 100 g, variegated colors",
-        "specs": [
-          [
-            "Fiber",
-            "100% Egyptian linen"
-          ],
-          [
-            "Weight",
-            "100 g"
-          ],
-          [
-            "Options",
-            "Raw (undyed) or dyed"
-          ]
-        ]
-      },
-      "ar": {
-        "name": "خيوط الكتان «الخيش» – جنجاه",
-        "key": "كتان مصري 100%، شلة 100 جرام، ألوان جنجاه",
-        "specs": [
-          [
-            "الخامة",
-            "كتان مصري 100%"
-          ],
-          [
-            "الوزن",
-            "الشلة 100 جرام"
-          ],
-          [
-            "الصباغة",
-            "صبغات أوروبية عالية الجودة، ألوان زاهية ثابتة"
-          ],
-          [
-            "الخيارات",
-            "متوفر الخام ومتوفر منه الألوان"
-          ]
-        ]
-      }
-    },
-    {
       "id": 9,
       "cat": "linen",
-      "img": "images/acrylic.svg",
+      "img": "images/acrylic/BLACK.svg",
       "imgs": [
-        "images/acrylic.svg",
         {
           "src": "images/acrylic/BLACK.svg",
           "code": "BLACK"
@@ -3815,9 +3718,8 @@
     {
       "id": 10,
       "cat": "macrame",
-      "img": "images/macrame-cotton.svg",
+      "img": "images/macrame/macrame-2IMG_3593.svg",
       "imgs": [
-        "images/macrame-cotton.svg",
         {
           "src": "images/macrame/macrame-2IMG_3593.svg",
           "code": "macrame-2IMG_3593"
@@ -3971,9 +3873,8 @@
     {
       "id": 11,
       "cat": "macrame",
-      "img": "images/macrame-polyester.svg",
+      "img": "images/polyester-macrame/_0001_نحاسي-غامق.svg",
       "imgs": [
-        "images/macrame-polyester.svg",
         {
           "src": "images/polyester-macrame/_0001_نحاسي-غامق.svg",
           "code": "_0001_نحاسي غامق"
