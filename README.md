@@ -6,7 +6,7 @@
 ## إزاي تعدّل المنتجات بنفسك
 
 1. افتح صفحة لوحة التحكم: `/admin.html` على نفس لينك الموقع
-   (مثال: `https://bright-catalog.vercel.app/admin.html`).
+   (مثال: `https://bright-catalog-dusky.vercel.app/admin`).
 2. أول مرة بس: اعمل مفتاح نشر (GitHub Token) والصقه في اللوحة —
    الخطوات مكتوبة جوه اللوحة نفسها. المفتاح بيتحفظ في متصفحك بس.
 3. عدّل أو ضيف أو امسح منتجات وصور، ورتّبهم بالأسهم.
@@ -19,8 +19,11 @@
 - لوحة التحكم بتحفظ التعديلات في مستودع GitHub ده
   (`mostaafaa98/Bright-Catalog-`)، وVercel بينشر النسخة الجديدة تلقائيًا
   مع كل حفظ — لو المستودع مربوط بمشروع Vercel (Git Integration).
-- لو الربط مش مفعّل: من Vercel افتح المشروع ← Settings ← Git ←
-  Connect Git Repository واختار `Bright-Catalog-` مرة واحدة بس.
+- **خطوة مرة واحدة قبل أول تعديل:** اربط المستودع بـ Vercel من
+  https://vercel.com/bright-7f09/bright-catalog/settings/git
+  ← Connect Git Repository ← GitHub (ثبّت إضافة Vercel على GitHub لو
+  طلب) ← اختار `Bright-Catalog-`. من غير الخطوة دي الحفظ هيوصل
+  GitHub بس الموقع مش هيتحدّث لوحده.
 
 ## ملفات المشروع
 
