@@ -69,6 +69,7 @@ nav.main a:hover{color:var(--brand-d)}
 .hero .wordmark .b{color:#d81b60}.hero .wordmark .r{color:#1a2a6b}.hero .wordmark .i{color:#f0a500}
 .hero .wordmark .g{color:#d32f2f}.hero .wordmark .h{color:#1e8e3e}.hero .wordmark .t{color:#039be5}
 .hero h1{font-family:var(--disp);font-weight:600;font-size:clamp(22px,3vw,34px);margin:22px auto 12px;max-width:760px;line-height:1.45}
+.hero h1.hero-sub{font-size:clamp(17px,2.1vw,21px);font-weight:500;color:var(--mut);margin:20px auto 0;line-height:1.5;letter-spacing:0}
 .hero p.lead{color:var(--mut);font-size:clamp(15px,1.7vw,17px);max-width:620px;margin:0 auto}
 .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 24px;border-radius:12px;font-size:15px;font-weight:600;min-height:48px;border:1px solid transparent}
@@ -213,8 +214,7 @@ html[lang="ar"] .modal-body .cat{letter-spacing:0;font-size:12px}
   <div class="hero">
     <div class="wrap">
       <div class="wordmark" id="wordmark" aria-hidden="true"><span class="b">B</span><span class="r">r</span><span class="i">i</span><span class="g">g</span><span class="h">h</span><span class="t">t</span></div>
-      <h1 data-i18n="heroTitle">Egyptian cotton, acrylic, linen, macramé and sewing threads</h1>
-      <p class="lead" data-i18n="heroLead">Bright for Threads &amp; Yarns manufactures and dyes its threads in its own factory in 6th of October City, Egypt, and supplies distributors and wholesalers.</p>
+      <h1 class="hero-sub" data-i18n="heroSub">Bright product catalog</h1>
       <div class="hero-cta">
         <a class="btn btn-dark" href="#catalog" data-i18n="heroCta1">Browse the catalog</a>
         <a class="btn btn-ghost" id="heroWa" href="https://wa.me/201034497729" target="_blank" rel="noopener">
@@ -298,12 +298,29 @@ html[lang="ar"] .modal-body .cat{letter-spacing:0;font-size:12px}
 var WA = "https://wa.me/201034497729";
 
 var CATS=[{id:"all",en:"All products",ar:"كل المنتجات"}];
+var CAT_ORDER=["pearl","cottonish","crochet","linen","macrame","sewing"];
+var CAT_LABEL={
+  pearl:{en:"Pearl Cotton",ar:"كوتن بارليه"},
+  cottonish:{en:"Crochet",ar:"كروشيه"},
+  crochet:{en:"Embroidery & Crochet",ar:"تطريز وكروشيه"},
+  linen:{en:"Acrylic & Linen",ar:"أكريليك وكتان"},
+  macrame:{en:"Macramé",ar:"مكرمية"},
+  sewing:{en:"Sewing Threads",ar:"خيوط حياكة"}
+};
+function orderCats(list){
+  var out=list.map(function(c){ var L=CAT_LABEL[c.id]; return L?{id:c.id,en:L.en,ar:L.ar}:c; });
+  out.sort(function(a,b){
+    var ia=CAT_ORDER.indexOf(a.id), ib=CAT_ORDER.indexOf(b.id);
+    if(ia<0) ia=99; if(ib<0) ib=99;
+    return ia-ib;
+  });
+  return out;
+}
 var PRODUCTS=[];
 
 var STR = {
 en:{brandSub:"Threads & Yarns — Egypt",navCatalog:"Catalog",navAbout:"About Bright",navContact:"Contact",navContact2:"Contact us",
- heroTitle:"Egyptian cotton, acrylic, linen, macramé and sewing threads",
- heroLead:"Bright for Threads & Yarns manufactures and dyes its threads in its own factory in 6th of October City, Egypt, and supplies distributors and wholesalers.",
+ heroSub:"Bright product catalog",
  heroCta1:"Browse the catalog",heroCta2:"WhatsApp us",
  catalogTitle:"Product catalog",
  catalogSub:"Pearl cotton, crochet yarns, embroidery floss, linen, acrylic, macramé and sewing thread.",
@@ -327,8 +344,7 @@ en:{brandSub:"Threads & Yarns — Egypt",navCatalog:"Catalog",navAbout:"About Br
  waGeneral:"Hello, I would like to ask about Bright products.",
  title:"Bright — Threads & Yarns | Product Catalog"},
 ar:{brandSub:"للخيوط — مصر",navCatalog:"الكتالوج",navAbout:"عن برايت",navContact:"تواصل معنا",navContact2:"تواصل معنا",
- heroTitle:"خيوط القطن المصري والأكريليك والكتان والمكرمية وخيوط الحياكة",
- heroLead:"شركة برايت للخيوط تصنع وتصبغ خيوطها في مصنعها بمدينة 6 أكتوبر بمصر، وتورّد للموزعين وتجار الجملة.",
+ heroSub:"كتالوج منتجات برايت",
  heroCta1:"تصفح الكتالوج",heroCta2:"راسلنا واتساب",
  catalogTitle:"كتالوج المنتجات",
  catalogSub:"كوتن بارليه، شلات كروشيه، خيوط تطريز، كتان، أكريليك، مكرمية وخيوط حياكة.",
@@ -522,7 +538,7 @@ document.getElementById("langAr").addEventListener("click", function(){ setLang(
 
 renderStatic();
 fetch("products.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){
-  CATS=[{id:"all",en:"All products",ar:"كل المنتجات"}].concat(d.categories||[]);
+  CATS=[{id:"all",en:"All products",ar:"كل المنتجات"}].concat(orderCats(d.categories||[]));
   PRODUCTS=d.products||[];
   renderChips(); renderGrid();
 }).catch(function(){ document.getElementById("empty").style.display="block"; });
