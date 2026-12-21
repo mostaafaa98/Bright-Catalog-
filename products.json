@@ -35,7 +35,10 @@
     {
       "id": 1,
       "cat": "pearl",
-      "img": "images/bright-pearl-cotton-size-8-mxwyqozb.jpg",
+      "img": "images/pearl-cotton.svg",
+      "imgs": [
+        "images/pearl-cotton.svg"
+      ],
       "en": {
         "name": "Bright Pearl Cotton – Size 8",
         "key": "100% Egyptian cotton, box of 10 balls, 280+ colors",
@@ -109,6 +112,9 @@
       "id": 2,
       "cat": "pearl",
       "img": "images/fine-pearl-cotton.svg",
+      "imgs": [
+        "images/fine-pearl-cotton.svg"
+      ],
       "en": {
         "name": "Bright Fine Pearl Cotton (Ahrame)",
         "key": "One grade finer than standard Bright, 280+ colors",
@@ -182,6 +188,9 @@
       "id": 3,
       "cat": "cottonish",
       "img": "images/cottonish-plus.svg",
+      "imgs": [
+        "images/cottonish-plus.svg"
+      ],
       "en": {
         "name": "Bright Cottonish Plus",
         "key": "Mercerized cotton crochet yarn, 100 g / 250 m, 50 colors",
@@ -243,6 +252,9 @@
       "id": 4,
       "cat": "cottonish",
       "img": "images/cottonish-super-plus.svg",
+      "imgs": [
+        "images/cottonish-super-plus.svg"
+      ],
       "en": {
         "name": "Bright Cottonish Super Plus",
         "key": "Mercerized cotton crochet yarn, 100 g / 200 m, 87 colors",
@@ -304,6 +316,9 @@
       "id": 5,
       "cat": "cottonish",
       "img": "images/cottonish-variegated.svg",
+      "imgs": [
+        "images/cottonish-variegated.svg"
+      ],
       "en": {
         "name": "Bright Cottonish Plus Variegated",
         "key": "Mercerized cotton, variegated shades, 100 g / 250 m",
@@ -365,6 +380,9 @@
       "id": 6,
       "cat": "crochet",
       "img": "images/cotton-crochet.svg",
+      "imgs": [
+        "images/cotton-crochet.svg"
+      ],
       "en": {
         "name": "Bright Cotton Crochet",
         "key": "100% Egyptian cotton, 3-ply, 50 g / 230 m, 70 colors",
@@ -422,6 +440,9 @@
       "id": 7,
       "cat": "crochet",
       "img": "images/embroidery-floss.svg",
+      "imgs": [
+        "images/embroidery-floss.svg"
+      ],
       "en": {
         "name": "Bright Embroidery Floss",
         "key": "Six divisible strands, 8 m skein, 120 colors",
@@ -479,6 +500,9 @@
       "id": 8,
       "cat": "linen",
       "img": "images/burlap-linen.svg",
+      "imgs": [
+        "images/burlap-linen.svg"
+      ],
       "en": {
         "name": "Bright Burlap (Eglin)",
         "key": "100% Egyptian linen, 100 g, raw or dyed",
@@ -524,6 +548,9 @@
       "id": 9,
       "cat": "linen",
       "img": "images/acrylic.svg",
+      "imgs": [
+        "images/acrylic.svg"
+      ],
       "en": {
         "name": "Bright Acrylic Yarn – Fluffy",
         "key": "100% acrylic, colorfast, 100 g / 180 m",
@@ -569,6 +596,9 @@
       "id": 10,
       "cat": "macrame",
       "img": "images/macrame-cotton.svg",
+      "imgs": [
+        "images/macrame-cotton.svg"
+      ],
       "en": {
         "name": "Bright Macramé Cord",
         "key": "100% Egyptian cotton cord, 2–5 mm, twisted or soft",
@@ -618,6 +648,9 @@
       "id": 11,
       "cat": "macrame",
       "img": "images/macrame-polyester.svg",
+      "imgs": [
+        "images/macrame-polyester.svg"
+      ],
       "en": {
         "name": "Bright Polyester Macramé",
         "key": "100% polyester, vibrant colorfast shades",
@@ -655,7 +688,7 @@
       "id": 12,
       "cat": "sewing",
       "img": "images/sewing-cone.svg",
-      "gallery": [
+      "imgs": [
         "images/sewing-cone.svg",
         "images/sewing-cone-2.svg",
         "images/sewing-box.svg",

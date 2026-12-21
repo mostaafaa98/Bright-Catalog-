@@ -158,7 +158,11 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(38px + max(env(safe-
 @media(max-width:760px){.modal-grid{grid-template-columns:1fr}}
 .modal-photo{background:var(--paper)}
 .modal-photo img.main{width:100%;height:100%;min-height:300px;max-height:560px;object-fit:cover}
-.thumbs{display:flex;gap:10px;padding:14px;background:var(--paper)}
+.modal-photo{position:relative}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:22px;line-height:1;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.gal-prev{inset-inline-start:12px}.gal-next{inset-inline-end:12px}
+.gal-count{position:absolute;bottom:12px;inset-inline-end:12px;z-index:2;background:rgba(24,19,14,.72);color:#fff;font-size:13px;padding:3px 12px;border-radius:999px;direction:ltr}
+.thumbs{display:flex;gap:10px;padding:14px;background:var(--paper);overflow-x:auto}
 .thumbs button{border:2px solid transparent;border-radius:6px;overflow:hidden;padding:0;width:74px;height:58px;background:none}
 .thumbs button.active{border-color:var(--gold)}
 .thumbs img{width:100%;height:100%;object-fit:cover}
@@ -353,6 +357,11 @@ var query = "";
 
 function catName(id){ for(var i=0;i<CATS.length;i++){ if(CATS[i].id===id) return CATS[i][lang]; } return ""; }
 function waLink(msg){ return WA + "?text=" + encodeURIComponent(msg); }
+function prodImgs(p){
+  if(p.imgs && p.imgs.length) return p.imgs;
+  if(p.gallery && p.gallery.length) return p.gallery;
+  return p.img ? [p.img] : [];
+}
 
 function renderStatic(){
   var s = STR[lang];
@@ -408,7 +417,7 @@ function renderGrid(){
   grid.innerHTML = list.map(function(p){
     var d = p[lang];
     return '<button type="button" class="card" data-id="'+p.id+'">'
-      + '<span class="ph"><img src="'+p.img+'" alt="'+d.name+'" loading="lazy"></span>'
+      + '<span class="ph"><img src="'+prodImgs(p)[0]+'" alt="'+d.name+'" loading="lazy"></span>'
       + '<span class="cat">'+catName(p.cat)+'</span>'
       + '<h3>'+d.name+'</h3>'
       + '<span class="key">'+d.key+'</span>'
@@ -425,17 +434,22 @@ function openModal(id){
   PRODUCTS.forEach(function(x){ if(x.id===id) p = x; });
   if(!p) return;
   var d = p[lang];
-  var gallery = p.gallery || [p.img];
+  var gallery = prodImgs(p);
   var rows = d.specs.map(function(r){ return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td></tr>"; }).join("");
   var thumbs = gallery.length > 1
     ? '<div class="thumbs">'+gallery.map(function(g,i){
-        return '<button type="button" data-src="'+g+'" class="'+(i===0?"active":"")+'"><img src="'+g+'" alt="" loading="lazy"></button>';
+        return '<button type="button" data-idx="'+i+'" class="'+(i===0?"active":"")+'"><img src="'+g+'" alt="" loading="lazy"></button>';
       }).join("")+'</div>'
+    : "";
+  var galNav = gallery.length > 1
+    ? '<button type="button" class="gal-nav gal-prev" id="galPrev" aria-label="Previous image">‹</button>'
+      + '<button type="button" class="gal-nav gal-next" id="galNext" aria-label="Next image">›</button>'
+      + '<span class="gal-count" id="galCount">1 / '+gallery.length+'</span>'
     : "";
   document.getElementById("modalBox").innerHTML =
     '<button type="button" class="modal-close" id="modalClose" aria-label="Close">✕</button>'
     + '<div class="modal-grid">'
-    +   '<div class="modal-photo"><img class="main" id="modalMain" src="'+gallery[0]+'" alt="'+d.name+'">'+thumbs+'</div>'
+    +   '<div class="modal-photo"><img class="main" id="modalMain" src="'+gallery[0]+'" alt="'+d.name+'">'+galNav+thumbs+'</div>'
     +   '<div class="modal-body">'
     +     '<p class="cat">'+catName(p.cat)+'</p>'
     +     '<h3>'+d.name+'</h3>'
@@ -448,14 +462,29 @@ function openModal(id){
   document.getElementById("modalBack").classList.add("open");
   document.body.style.overflow = "hidden";
   document.getElementById("modalClose").addEventListener("click", closeModal);
+  var gi = 0;
   var th = document.querySelectorAll(".thumbs button");
+  function showImg(n){
+    gi = (n + gallery.length) % gallery.length;
+    document.getElementById("modalMain").src = gallery[gi];
+    th.forEach(function(x,i){ x.classList.toggle("active", i===gi); });
+    var c = document.getElementById("galCount");
+    if(c) c.textContent = (gi+1) + " / " + gallery.length;
+  }
   th.forEach(function(b){
-    b.addEventListener("click", function(){
-      document.getElementById("modalMain").src = b.getAttribute("data-src");
-      th.forEach(function(x){ x.classList.remove("active"); });
-      b.classList.add("active");
-    });
+    b.addEventListener("click", function(){ showImg(parseInt(b.getAttribute("data-idx"),10)); });
   });
+  var gp = document.getElementById("galPrev"), gn = document.getElementById("galNext");
+  if(gp) gp.addEventListener("click", function(){ showImg(gi-1); });
+  if(gn) gn.addEventListener("click", function(){ showImg(gi+1); });
+  var mainImg = document.getElementById("modalMain"), touchX = null;
+  mainImg.addEventListener("touchstart", function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  mainImg.addEventListener("touchend", function(e){
+    if(touchX === null || gallery.length < 2) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 45) showImg(gi + (dx < 0 ? 1 : -1));
+    touchX = null;
+  }, {passive:true});
 }
 function closeModal(){
   document.getElementById("modalBack").classList.remove("open");
