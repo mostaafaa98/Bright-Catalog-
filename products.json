@@ -35,21 +35,8 @@
     {
       "id": 1,
       "cat": "pearl",
-      "img": "images/pearl-cotton.svg",
+      "img": "images/pearl-cotton/007.svg",
       "imgs": [
-        "images/pearl-cotton.svg",
-        {
-          "src": "images/pearl-cotton/Color-Chart-1.svg",
-          "code": "Color Chart 1"
-        },
-        {
-          "src": "images/pearl-cotton/Color-Chart-2.svg",
-          "code": "Color Chart 2"
-        },
-        {
-          "src": "images/pearl-cotton/Color-Chart-3.svg",
-          "code": "Color Chart 3"
-        },
         {
           "src": "images/pearl-cotton/007.svg",
           "code": "007"
@@ -4168,12 +4155,8 @@
     {
       "id": 12,
       "cat": "sewing",
-      "img": "images/sewing-cone.svg",
+      "img": "images/sewing-thread/004.svg",
       "imgs": [
-        "images/sewing-cone.svg",
-        "images/sewing-cone-2.svg",
-        "images/sewing-box.svg",
-        "images/sewing-small-box.svg",
         {
           "src": "images/sewing-thread/004.svg",
           "code": "004"
