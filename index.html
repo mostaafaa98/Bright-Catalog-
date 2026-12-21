@@ -369,7 +369,7 @@ ar:{brandSub:"للخيوط — مصر",navCatalog:"الكتالوج",navAbout:"�
  title:"برايت — للخيوط | كتالوج المنتجات"}
 };
 
-var lang = "en";
+var lang = /[?&]lang=ar\b/.test(location.search) ? "ar" : "en";
 var activeCat = "all";
 var query = "";
 
