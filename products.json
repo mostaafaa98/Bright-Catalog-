@@ -1,0 +1,734 @@
+{
+  "categories": [
+    {
+      "id": "pearl",
+      "en": "Pearl Cotton",
+      "ar": "كوتن بارليه"
+    },
+    {
+      "id": "cottonish",
+      "en": "Cottonish Crochet",
+      "ar": "شلات كروشيه كوتونيش"
+    },
+    {
+      "id": "crochet",
+      "en": "Cotton Crochet & Embroidery",
+      "ar": "كوتن كروشيه وتطريز"
+    },
+    {
+      "id": "linen",
+      "en": "Linen & Acrylic",
+      "ar": "الكتان والأكريليك"
+    },
+    {
+      "id": "macrame",
+      "en": "Macramé",
+      "ar": "المكرمية"
+    },
+    {
+      "id": "sewing",
+      "en": "Sewing Thread",
+      "ar": "خيوط الحياكة"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "cat": "pearl",
+      "img": "images/pearl-cotton.svg",
+      "en": {
+        "name": "Bright Pearl Cotton – Size 8",
+        "key": "100% Egyptian cotton, box of 10 balls, 280+ colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton, long staple"
+          ],
+          [
+            "Size",
+            "8 (8wt), 2-ply, non-divisible"
+          ],
+          [
+            "Finish",
+            "Double gassed and double mercerized for a pearl sheen"
+          ],
+          [
+            "Dyeing",
+            "European dyes, 100% colorfast"
+          ],
+          [
+            "Packing",
+            "Box of 10 balls, 100 g total"
+          ],
+          [
+            "Ball",
+            "10 g, 80 m / 87 yd"
+          ],
+          [
+            "Colors",
+            "280+ colors, solid and variegated"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "علب برايت كوتن بارليه – مقاس 8",
+        "key": "قطن مصري 100%، علبة 10 بكرات، أكثر من 200 لون",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، تيلة طويلة"
+          ],
+          [
+            "المقاس",
+            "سمك الخيط 8، طبقتين"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة، ألوان ثابتة"
+          ],
+          [
+            "التعبئة",
+            "علبة تحتوي على 10 بكرات"
+          ],
+          [
+            "البكرة",
+            "10 جرام، طول الخيط 80 متر"
+          ],
+          [
+            "الألوان",
+            "أكثر من 200 لون قابلة للزيادة، سادة وجنجاه"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "cat": "pearl",
+      "img": "images/fine-pearl-cotton.svg",
+      "en": {
+        "name": "Bright Fine Pearl Cotton (Ahrame)",
+        "key": "One grade finer than standard Bright, 280+ colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton, long staple"
+          ],
+          [
+            "Size",
+            "8, one grade finer than standard Bright, 2-ply"
+          ],
+          [
+            "Finish",
+            "Double gassed and double mercerized, non-divisible"
+          ],
+          [
+            "Dyeing",
+            "European dyes, 100% colorfast"
+          ],
+          [
+            "Packing",
+            "Box of 10 balls, 100 g total"
+          ],
+          [
+            "Ball",
+            "10 g, 80 m / 87 yd"
+          ],
+          [
+            "Colors",
+            "280+ colors, solid and variegated"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "علب فاين كوتن بارليه «الأهرام»",
+        "key": "أدق وأرفع درجة من علب برايت، أكثر من 200 لون",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، طبقتين"
+          ],
+          [
+            "المقاس",
+            "سمك الخيط 8، أدق وأرفع درجة من علب برايت"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة"
+          ],
+          [
+            "التعبئة",
+            "علبة تحتوي على 10 بكرات"
+          ],
+          [
+            "البكرة",
+            "10 جرام، طول الخيط 90 متر"
+          ],
+          [
+            "الألوان",
+            "أكثر من 200 لون قابلة للزيادة، سادة وجنجاه"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "cat": "cottonish",
+      "img": "images/cottonish-plus.svg",
+      "en": {
+        "name": "Bright Cottonish Plus",
+        "key": "Mercerized cotton crochet yarn, 100 g / 250 m, 50 colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% cotton, mercerized"
+          ],
+          [
+            "Origin",
+            "Made in Egypt"
+          ],
+          [
+            "Weight / length",
+            "100 g / 3.53 oz, 250 m / 273 yd"
+          ],
+          [
+            "Hook",
+            "Crochet hook 1.5–3 mm"
+          ],
+          [
+            "Colors",
+            "50 colors"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "كوتونيش بلس",
+        "key": "شلة كروشيه قطن مصري، 100 جرام / 250 متر",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، أربعة طبقات"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة"
+          ],
+          [
+            "الوزن / الطول",
+            "الشلة 100 جرام، طول الخيط 250 متر"
+          ],
+          [
+            "الإبرة",
+            "إبر كروشيه مقاس 1.5 – 3 مللي"
+          ],
+          [
+            "الألوان",
+            "العديد من الألوان السادة القابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "cat": "cottonish",
+      "img": "images/cottonish-super-plus.svg",
+      "en": {
+        "name": "Bright Cottonish Super Plus",
+        "key": "Mercerized cotton crochet yarn, 100 g / 200 m, 87 colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% cotton, mercerized"
+          ],
+          [
+            "Origin",
+            "Made in Egypt"
+          ],
+          [
+            "Weight / length",
+            "100 g / 3.53 oz, 200 m / 219 yd"
+          ],
+          [
+            "Hook",
+            "Crochet hook 3–4 mm"
+          ],
+          [
+            "Colors",
+            "87 colors"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "كوتونيش سوبر بلس",
+        "key": "شلة كروشيه قطن مصري، 100 جرام / 200 متر",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، أربعة طبقات"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة"
+          ],
+          [
+            "الوزن / الطول",
+            "الشلة 100 جرام، طول الخيط 200 متر"
+          ],
+          [
+            "الإبرة",
+            "إبر كروشيه مقاس 3 – 4 مللي"
+          ],
+          [
+            "الألوان",
+            "العديد من الألوان السادة القابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "cat": "cottonish",
+      "img": "images/cottonish-variegated.svg",
+      "en": {
+        "name": "Bright Cottonish Plus Variegated",
+        "key": "Mercerized cotton, variegated shades, 100 g / 250 m",
+        "specs": [
+          [
+            "Fiber",
+            "100% cotton, mercerized"
+          ],
+          [
+            "Origin",
+            "Made in Egypt"
+          ],
+          [
+            "Weight / length",
+            "100 g / 3.53 oz, 250 m / 273 yd"
+          ],
+          [
+            "Hook",
+            "Crochet hook 1.5–3 mm"
+          ],
+          [
+            "Colors",
+            "Variegated colors"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "كوتونيش بلس – جنجاه",
+        "key": "شلة كروشيه قطن مصري بألوان متدرجة، 100 جرام / 250 متر",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، أربعة طبقات"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة"
+          ],
+          [
+            "الوزن / الطول",
+            "الشلة 100 جرام، طول الخيط 250 متر"
+          ],
+          [
+            "الإبرة",
+            "إبر كروشيه مقاس 1.5 – 3 مللي"
+          ],
+          [
+            "الألوان",
+            "ألوان جنجاه متعددة الدرجات قابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "cat": "crochet",
+      "img": "images/cotton-crochet.svg",
+      "en": {
+        "name": "Bright Cotton Crochet",
+        "key": "100% Egyptian cotton, 3-ply, 50 g / 230 m, 70 colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton, 3-ply, smooth and soft"
+          ],
+          [
+            "Weight / length",
+            "50 g, 230 m / 250 yd"
+          ],
+          [
+            "Needle",
+            "No. 1–2.5 (50 g and 100 g sizes)"
+          ],
+          [
+            "Use",
+            "Clothes and crochet and embroidery projects, for adults and babies"
+          ],
+          [
+            "Colors",
+            "70 solid colors"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "بكرات الكوتن كروشيه",
+        "key": "قطن مصري 100%، 3 طبقات، 50 جرام / 230 متر",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، 3 طبقات"
+          ],
+          [
+            "الوزن / الطول",
+            "البكرة 50 جرام، طول الخيط 230 متر"
+          ],
+          [
+            "الإبرة",
+            "إبر مقاس 1 – 2.5 مللي"
+          ],
+          [
+            "الاستخدام",
+            "كروشيه دقيق: مفارش، دانتيل، ملابس خفيفة"
+          ],
+          [
+            "الألوان",
+            "العديد من الألوان القابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "cat": "crochet",
+      "img": "images/embroidery-floss.svg",
+      "en": {
+        "name": "Bright Embroidery Floss",
+        "key": "Six divisible strands, 8 m skein, 120 colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% cotton, mercerized, made in Egypt"
+          ],
+          [
+            "Strands",
+            "Six strands, divisible into single strands"
+          ],
+          [
+            "Skein",
+            "8 m per skein"
+          ],
+          [
+            "Colors",
+            "120 colors, colorfast and fade resistant"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "علب المالونية «التطريز»",
+        "key": "قطن مصري طويل التيلة، 6 طبقات قابلة للتقسيم، 250 لون",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري طويل التيلة 100%"
+          ],
+          [
+            "الطبقات",
+            "6 طبقات قابلة للتقسيم"
+          ],
+          [
+            "التعبئة",
+            "علبة تحتوي على 12 شلة من نفس اللون"
+          ],
+          [
+            "الشلة",
+            "2 جرام، طول الخيط 8 متر"
+          ],
+          [
+            "الاستخدام",
+            "جميع أنواع مشاريع التطريز اليدوي"
+          ],
+          [
+            "الألوان",
+            "250 لون قابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "cat": "linen",
+      "img": "images/burlap-linen.svg",
+      "en": {
+        "name": "Bright Burlap (Eglin)",
+        "key": "100% Egyptian linen, 100 g, raw or dyed",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian linen"
+          ],
+          [
+            "Weight",
+            "100 g"
+          ],
+          [
+            "Options",
+            "Raw (undyed) or dyed"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "خيوط الكتان «الخيش»",
+        "key": "كتان مصري 100%، شلة 100 جرام، خام أو ملون",
+        "specs": [
+          [
+            "الخامة",
+            "كتان مصري 100%"
+          ],
+          [
+            "الوزن",
+            "الشلة 100 جرام"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة، ألوان زاهية ثابتة"
+          ],
+          [
+            "الخيارات",
+            "متوفر الخام ومتوفر منه الألوان"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "cat": "linen",
+      "img": "images/acrylic.svg",
+      "en": {
+        "name": "Bright Acrylic Yarn – Fluffy",
+        "key": "100% acrylic, colorfast, 100 g / 180 m",
+        "specs": [
+          [
+            "Fiber",
+            "100% acrylic, 100% colorfast"
+          ],
+          [
+            "Weight / length",
+            "100 g, 180 m / 197 yd"
+          ],
+          [
+            "Needle",
+            "Crochet 3.5–5, hand knitting 4–6"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "خيوط الأكريليك",
+        "key": "أكريليك 100%، شلة 100 جرام / 180 متر",
+        "specs": [
+          [
+            "الخامة",
+            "أكريليك 100%"
+          ],
+          [
+            "الوزن / الطول",
+            "الشلة 100 جرام، طول الخيط 180 متر"
+          ],
+          [
+            "الإبرة",
+            "كروشيه 3.5 – 5 مللي، تريكو يدوي 4 – 6 مللي"
+          ],
+          [
+            "الألوان",
+            "العديد من الألوان القابلة للزيادة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "cat": "macrame",
+      "img": "images/macrame-cotton.svg",
+      "en": {
+        "name": "Bright Macramé Cord",
+        "key": "100% Egyptian cotton cord, 2–5 mm, twisted or soft",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton cord"
+          ],
+          [
+            "Sizes",
+            "2, 3, 4 and 5 mm"
+          ],
+          [
+            "Types",
+            "Twisted, or unraveled (soft / brushed)"
+          ],
+          [
+            "Colors",
+            "Natural (undyed) or vibrant colorfast colors"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "خيوط برايت مكرمية قطن",
+        "key": "مكرمية قطن مصري 100%، مقاسات 2 – 5 مللي",
+        "specs": [
+          [
+            "الخامة",
+            "مكرمية قطن مصري 100%"
+          ],
+          [
+            "المقاسات",
+            "2، 3، 4، 5 مللي"
+          ],
+          [
+            "الأنواع",
+            "مكرمية مبرومة، ومكرمية محلولة"
+          ],
+          [
+            "الألوان",
+            "خام، أو ألوان ثابتة"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "cat": "macrame",
+      "img": "images/macrame-polyester.svg",
+      "en": {
+        "name": "Bright Polyester Macramé",
+        "key": "100% polyester, vibrant colorfast shades",
+        "specs": [
+          [
+            "Fiber",
+            "100% polyester"
+          ],
+          [
+            "Colors",
+            "Dyed in vibrant colorfast shades that do not fade"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "مكرمية بوليستر «السلسلة»",
+        "key": "مكرمية بوليستر 100%، ألوان زاهية ثابتة",
+        "specs": [
+          [
+            "الخامة",
+            "مكرمية بوليستر 100%"
+          ],
+          [
+            "الألوان",
+            "ألوان زاهية ثابتة لا تبهت"
+          ],
+          [
+            "البيع",
+            "يباع بالكيلو"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "cat": "sewing",
+      "img": "images/sewing-cone.svg",
+      "gallery": [
+        "images/sewing-cone.svg",
+        "images/sewing-cone-2.svg",
+        "images/sewing-box.svg",
+        "images/sewing-small-box.svg"
+      ],
+      "en": {
+        "name": "Bright Sewing Thread",
+        "key": "Spun polyester 40/2 – 42/2, cone 145 g / 5000 m, 100+ colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% spun polyester sewing thread"
+          ],
+          [
+            "Count",
+            "40/2 – 42/2, TFO twisted"
+          ],
+          [
+            "Cone",
+            "145 g / 5000 m; other sizes 500 g and 1 kg"
+          ],
+          [
+            "Small cone",
+            "500 m, box of 12 cones"
+          ],
+          [
+            "Packing",
+            "50 or 120 cones per box"
+          ],
+          [
+            "Colors",
+            "100+ colors"
+          ],
+          [
+            "Production",
+            "All production stages made in our factory, for high working speed"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "خيوط الحياكة",
+        "key": "بوليستر 100%، نمرة 40/2 – 42/2، بكرة 145 جرام / 5000 متر",
+        "specs": [
+          [
+            "الخامة",
+            "خيط حياكة من البوليستر 100%"
+          ],
+          [
+            "النمرة",
+            "40/2 – 42/2"
+          ],
+          [
+            "البكرة",
+            "145 جرام صافي / 5000 متر، وأحجام أخرى 500 جرام و1 كيلوجرام"
+          ],
+          [
+            "البكرة الصغيرة",
+            "500 متر، العلبة 12 بكرة"
+          ],
+          [
+            "التعبئة",
+            "50 أو 144 بكرة في الكرتونة"
+          ],
+          [
+            "الألوان",
+            "أكثر من 300 لون"
+          ],
+          [
+            "الإنتاج",
+            "مراحل الإنتاج جميعها تتم في مصنعنا، مصمم للعمل بسرعات تشغيل عالية"
+          ]
+        ]
+      }
+    }
+  ]
+}

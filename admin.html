@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة تحكم كتالوج Bright</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#211a14;--soft:#5c5348;--line:#e3ded6;--brown:#4a2c14;--gold:#a97e2f;--paper:#f6f5f3;--ok:#1e7d46;--err:#b3261e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Tajawal',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:28px;margin-bottom:6px}
+.sub{color:var(--soft);margin-bottom:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:20px}
+.card h2{font-size:20px;margin-bottom:12px}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 5px}
+input[type=text],input[type=password],select,textarea{width:100%;font-family:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.en{direction:ltr;text-align:left}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:11px 22px;border-radius:999px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;min-height:44px}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-brown{background:var(--brown);border-color:var(--brown);color:#fff}
+.btn-danger{border-color:var(--err);color:var(--err)}
+.btn-sm{padding:7px 14px;min-height:36px;font-size:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.prod{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px;background:#fff}
+.prod img{width:84px;height:70px;object-fit:cover;border-radius:6px;background:var(--paper);flex:none}
+.prod .info{flex:1;min-width:160px}
+.prod .info b{display:block;font-size:16px}
+.prod .info span{color:var(--soft);font-size:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}.prod{flex-wrap:wrap}}
+#status{position:sticky;bottom:16px;background:var(--ink);color:#fff;border-radius:10px;padding:14px 18px;display:none;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#status.ok{background:var(--ok)}#status.err{background:var(--err)}
+ol{padding-inline-start:22px}li{margin-bottom:6px}
+code{background:var(--paper);padding:1px 7px;border-radius:5px;direction:ltr;unicode-bidi:embed;font-size:14px}
+.note{color:var(--soft);font-size:14px;margin-top:8px}
+.thumb-prev{width:160px;height:120px;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin-top:8px;display:none}
+a{color:var(--brown);font-weight:700}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>لوحة تحكم كتالوج Bright</h1>
+  <p class="sub">من هنا تضيف وتعدّل وتمسح المنتجات والصور. بعد ما تضغط «حفظ ونشر» التعديل بيظهر لكل العملاء على الموقع خلال دقيقة تقريبًا.</p>
+
+  <div class="card" id="tokenCard">
+    <h2>أول مرة بس: مفتاح النشر (GitHub Token)</h2>
+    <p>عشان الحفظ يتنشر على الموقع، اللوحة محتاجة مفتاح من حساب GitHub بتاعك. المفتاح بيتحفظ في متصفحك انت بس، ومش بيتبعت لأي حد غير GitHub.</p>
+    <ol>
+      <li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">صفحة إنشاء مفتاح جديد على GitHub</a> وسجّل دخول بحسابك <code>mostaafaa98</code>.</li>
+      <li>في <b>Token name</b> اكتب: <code>bright-catalog-admin</code></li>
+      <li>في <b>Expiration</b> اختر مدة طويلة (مثلًا سنة).</li>
+      <li>في <b>Repository access</b> اختر <b>Only select repositories</b> واختار <code>Bright-Catalog-</code> بس.</li>
+      <li>في <b>Permissions ← Repository permissions</b> دور على <b>Contents</b> وخلّيها <b>Read and write</b>.</li>
+      <li>اضغط <b>Generate token</b> وانسخ المفتاح والصقه هنا:</li>
+    </ol>
+    <label for="token">المفتاح (Token)</label>
+    <input type="password" id="token" class="en" placeholder="github_pat_..." autocomplete="off">
+    <div class="row" style="margin-top:14px">
+      <button class="btn btn-brown" id="saveToken" type="button">حفظ المفتاح في المتصفح</button>
+      <button class="btn hidden" id="forgetToken" type="button">نسيان المفتاح من المتصفح</button>
+    </div>
+    <p class="note" id="tokenState"></p>
+  </div>
+
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <h2 style="margin:0">المنتجات</h2>
+      <button class="btn btn-dark" id="addBtn" type="button">+ إضافة منتج جديد</button>
+    </div>
+    <p class="note">رتّب المنتجات بالأسهم ↑ ↓. أي تعديل مش هيتنشر غير لما تضغط «حفظ ونشر» تحت.</p>
+    <div id="list" style="margin-top:16px"></div>
+  </div>
+
+  <div class="card hidden" id="editor">
+    <h2 id="editorTitle">تعديل منتج</h2>
+    <div class="grid2">
+      <div><label>اسم المنتج (عربي)</label><input type="text" id="f_name_ar"></div>
+      <div><label>Product name (English)</label><input type="text" id="f_name_en" class="en"></div>
+      <div><label>وصف مختصر (عربي)</label><input type="text" id="f_key_ar"></div>
+      <div><label>Short description (English)</label><input type="text" id="f_key_en" class="en"></div>
+      <div><label>التصنيف</label><select id="f_cat"></select></div>
+      <div><label>أو تصنيف جديد (عربي / English) — اختياري</label><input type="text" id="f_newcat" placeholder="مثال: خيوط خاصة / Specialty Yarns"></div>
+    </div>
+    <label>صورة المنتج</label>
+    <img class="thumb-prev" id="imgPrev" alt="">
+    <input type="file" id="f_img" accept="image/*" style="margin-top:10px">
+    <p class="note">اختر صورة جديدة لاستبدال الحالية، أو سيبها فاضية للإبقاء على الصورة الحالية. الصور الكبيرة بتتصغّر تلقائيًا قبل الرفع.</p>
+    <div class="grid2">
+      <div><label>المواصفات (عربي) — كل مواصفة في سطر: الاسم: القيمة</label><textarea id="f_specs_ar" placeholder="الخامة: قطن مصري 100%&#10;الوزن: 100 جرام"></textarea></div>
+      <div><label>Specifications (English) — one per line: Name: Value</label><textarea id="f_specs_en" class="en" placeholder="Fiber: 100% Egyptian cotton&#10;Weight: 100 g"></textarea></div>
+    </div>
+    <div class="row" style="margin-top:18px">
+      <button class="btn btn-dark" id="applyBtn" type="button">تطبيق التعديل</button>
+      <button class="btn" id="cancelBtn" type="button">إلغاء</button>
+      <button class="btn btn-danger" id="deleteBtn" type="button">حذف المنتج</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>النشر</h2>
+    <p class="note">زرار «حفظ ونشر» بيرفع المنتجات والصور الجديدة على GitHub، والموقع بيتحدّث تلقائيًا بعدها بحوالي دقيقة.</p>
+    <div class="row" style="margin-top:14px">
+      <button class="btn btn-brown" id="publishBtn" type="button">حفظ ونشر على الموقع</button>
+      <a class="btn" href="index.html" target="_blank" rel="noopener">معاينة الموقع</a>
+    </div>
+  </div>
+
+  <div id="status"></div>
+</div>
+
+<script>
+var OWNER="mostaafaa98", REPO="Bright-Catalog-", BRANCH="main";
+var API="https://api.github.com/repos/"+OWNER+"/"+REPO+"/contents/";
+var data={categories:[],products:[]};
+var editingId=null;       // product id being edited, or "new"
+var pendingImages={};     // path -> {base64, previewUrl} new/replaced images not yet uploaded
+var removedImages=[];     // image paths to delete on publish (only images/ uploads)
+
+function $(id){return document.getElementById(id);}
+function status(msg,kind){var s=$("status");s.textContent=msg;s.className=kind||"";s.style.display="block";clearTimeout(s._t);s._t=setTimeout(function(){s.style.display="none";},9000);}
+function token(){return localStorage.getItem("brightCatalogToken")||"";}
+function refreshTokenState(){
+  var has=!!token();
+  $("tokenState").textContent=has?"المفتاح محفوظ في هذا المتصفح. تقدر تعدّل وتنشر.":"لسه مفيش مفتاح محفوظ — تقدر تتفرج وتعدّل، بس النشر محتاج المفتاح.";
+  $("forgetToken").classList.toggle("hidden",!has);
+  $("token").value="";
+}
+$("saveToken").addEventListener("click",function(){
+  var v=$("token").value.trim();
+  if(!v){status("الصق المفتاح الأول.","err");return;}
+  localStorage.setItem("brightCatalogToken",v);refreshTokenState();status("تم حفظ المفتاح في المتصفح.","ok");
+});
+$("forgetToken").addEventListener("click",function(){localStorage.removeItem("brightCatalogToken");refreshTokenState();status("تم مسح المفتاح من المتصفح.","ok");});
+
+function catName(id){for(var i=0;i<data.categories.length;i++)if(data.categories[i].id===id)return data.categories[i].ar;return id;}
+
+function renderList(){
+  var box=$("list");box.innerHTML="";
+  data.products.forEach(function(p,idx){
+    var div=document.createElement("div");div.className="prod";
+    var src=(pendingImages[p.img]&&pendingImages[p.img].previewUrl)||p.img;
+    div.innerHTML='<img src="'+src+'" alt=""><div class="info"><b></b><span></span></div>'
+      +'<button class="btn btn-sm" data-act="up" type="button">↑</button>'
+      +'<button class="btn btn-sm" data-act="down" type="button">↓</button>'
+      +'<button class="btn btn-sm btn-dark" data-act="edit" type="button">تعديل</button>';
+    div.querySelector("b").textContent=p.ar.name;
+    div.querySelector("span").textContent=catName(p.cat)+" — "+p.en.name;
+    div.querySelectorAll("button").forEach(function(b){
+      b.addEventListener("click",function(){
+        var act=b.getAttribute("data-act");
+        if(act==="edit")openEditor(p.id);
+        if(act==="up"&&idx>0){var t=data.products[idx-1];data.products[idx-1]=p;data.products[idx]=t;renderList();}
+        if(act==="down"&&idx<data.products.length-1){var t=data.products[idx+1];data.products[idx+1]=p;data.products[idx]=t;renderList();}
+      });
+    });
+    box.appendChild(div);
+  });
+  if(!data.products.length)box.innerHTML='<p class="note">لا توجد منتجات بعد.</p>';
+}
+
+function specsToText(specs){return (specs||[]).map(function(r){return r[0]+": "+r[1];}).join("\n");}
+function textToSpecs(t){
+  return t.split("\n").map(function(l){return l.trim();}).filter(Boolean).map(function(l){
+    var i=l.indexOf(":");if(i===-1)i=l.indexOf("：");
+    if(i===-1)return [l,""];
+    return [l.slice(0,i).trim(),l.slice(i+1).trim()];
+  });
+}
+
+function fillCats(selected){
+  var sel=$("f_cat");sel.innerHTML="";
+  data.categories.forEach(function(c){
+    var o=document.createElement("option");o.value=c.id;o.textContent=c.ar+" / "+c.en;
+    if(c.id===selected)o.selected=true;sel.appendChild(o);
+  });
+}
+
+function openEditor(id){
+  editingId=id;
+  var p=id==="new"?{cat:data.categories[0]?data.categories[0].id:"",img:"",en:{name:"",key:"",specs:[]},ar:{name:"",key:"",specs:[]}}
+                  :data.products.filter(function(x){return x.id===id;})[0];
+  if(!p)return;
+  $("editorTitle").textContent=id==="new"?"إضافة منتج جديد":"تعديل: "+p.ar.name;
+  $("f_name_ar").value=p.ar.name;$("f_name_en").value=p.en.name;
+  $("f_key_ar").value=p.ar.key;$("f_key_en").value=p.en.key;
+  $("f_specs_ar").value=specsToText(p.ar.specs);
+  $("f_specs_en").value=specsToText(p.en.specs);
+  $("f_newcat").value="";$("f_img").value="";
+  fillCats(p.cat);
+  var prev=$("imgPrev");
+  var src=(pendingImages[p.img]&&pendingImages[p.img].previewUrl)||p.img;
+  if(src){prev.src=src;prev.style.display="block";}else{prev.style.display="none";}
+  $("deleteBtn").style.display=id==="new"?"none":"";
+  $("editor").classList.remove("hidden");
+  $("editor").scrollIntoView({behavior:"smooth"});
+}
+
+$("addBtn").addEventListener("click",function(){openEditor("new");});
+$("cancelBtn").addEventListener("click",function(){$("editor").classList.add("hidden");editingId=null;});
+
+$("f_img").addEventListener("change",function(){
+  var f=this.files[0];if(!f)return;
+  var prev=$("imgPrev");prev.src=URL.createObjectURL(f);prev.style.display="block";
+});
+
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"product";}
+
+function processImage(file){
+  return new Promise(function(resolve,reject){
+    var img=new Image();
+    img.onload=function(){
+      var max=1200,scale=Math.min(1,max/Math.max(img.width,img.height));
+      var c=document.createElement("canvas");
+      c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);
+      c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+      var url=c.toDataURL("image/jpeg",0.85);
+      resolve({base64:url.split(",")[1],previewUrl:url});
+    };
+    img.onerror=reject;
+    img.src=URL.createObjectURL(file);
+  });
+}
+
+$("applyBtn").addEventListener("click",function(){
+  var nameAr=$("f_name_ar").value.trim(),nameEn=$("f_name_en").value.trim();
+  if(!nameAr||!nameEn){status("اكتب اسم المنتج بالعربي والإنجليزي.","err");return;}
+  var catId=$("f_cat").value;
+  var newCat=$("f_newcat").value.trim();
+  if(newCat){
+    var parts=newCat.split("/").map(function(s){return s.trim();});
+    catId=slug(parts[1]||parts[0])+"-"+Date.now().toString(36);
+    data.categories.push({id:catId,ar:parts[0],en:parts[1]||parts[0]});
+  }
+  var finish=function(imgPath){
+    var prod={
+      id:editingId==="new"?Date.now():editingId,
+      cat:catId,img:imgPath,
+      en:{name:nameEn,key:$("f_key_en").value.trim(),specs:textToSpecs($("f_specs_en").value)},
+      ar:{name:nameAr,key:$("f_key_ar").value.trim(),specs:textToSpecs($("f_specs_ar").value)}
+    };
+    if(editingId==="new"){data.products.push(prod);}
+    else{
+      var old=data.products.filter(function(x){return x.id===editingId;})[0];
+      if(old&&old.gallery)prod.gallery=old.gallery;
+      if(old&&old.img&&old.img!==imgPath&&old.img.indexOf("images/")===0)removedImages.push(old.img);
+      data.products=data.products.map(function(x){return x.id===editingId?prod:x;});
+    }
+    $("editor").classList.add("hidden");editingId=null;renderList();
+    status("تم تطبيق التعديل. اضغط «حفظ ونشر» عشان يظهر على الموقع.","ok");
+  };
+  var file=$("f_img").files[0];
+  var current=editingId==="new"?"":(data.products.filter(function(x){return x.id===editingId;})[0]||{}).img||"";
+  if(file){
+    processImage(file).then(function(res){
+      var path="images/"+slug(nameEn)+"-"+Date.now().toString(36)+".jpg";
+      pendingImages[path]=res;finish(path);
+    }).catch(function(){status("مقدرتش أقرأ الصورة دي، جرّب صورة تانية.","err");});
+  }else if(!current){
+    status("اختر صورة للمنتج.","err");
+  }else finish(current);
+});
+
+$("deleteBtn").addEventListener("click",function(){
+  if(editingId==="new"||editingId===null)return;
+  var p=data.products.filter(function(x){return x.id===editingId;})[0];
+  if(!confirm("حذف «"+(p?p.ar.name:"")+"» نهائيًا من الكتالوج؟"))return;
+  if(p&&p.img&&p.img.indexOf("images/")===0)removedImages.push(p.img);
+  data.products=data.products.filter(function(x){return x.id!==editingId;});
+  $("editor").classList.add("hidden");editingId=null;renderList();
+  status("تم حذف المنتج. اضغط «حفظ ونشر» عشان يتنشر الحذف.","ok");
+});
+
+/* ---------- GitHub publishing ---------- */
+function ghHeaders(){return {"Authorization":"Bearer "+token(),"Accept":"application/vnd.github+json","Content-Type":"application/json"};}
+function b64encodeUtf8(s){return btoa(unescape(encodeURIComponent(s)));}
+
+function ghGetSha(path){
+  return fetch(API+path+"?ref="+BRANCH,{headers:ghHeaders()}).then(function(r){
+    if(r.status===404)return null;
+    if(!r.ok)throw new Error("GitHub "+r.status);
+    return r.json().then(function(j){return j.sha;});
+  });
+}
+function ghPut(path,base64,message){
+  return ghGetSha(path).then(function(sha){
+    var body={message:message,content:base64,branch:BRANCH};
+    if(sha)body.sha=sha;
+    return fetch(API+path,{method:"PUT",headers:ghHeaders(),body:JSON.stringify(body)});
+  }).then(function(r){
+    if(!r.ok)return r.text().then(function(t){throw new Error("رفع "+path+" فشل ("+r.status+")");});
+    return r.json();
+  });
+}
+function ghDelete(path){
+  return ghGetSha(path).then(function(sha){
+    if(!sha)return null;
+    return fetch(API+path,{method:"DELETE",headers:ghHeaders(),
+      body:JSON.stringify({message:"admin: remove image "+path,sha:sha,branch:BRANCH})});
+  });
+}
+
+$("publishBtn").addEventListener("click",function(){
+  if(!token()){status("محتاج مفتاح النشر الأول — شوف الخطوات فوق.","err");$("tokenCard").scrollIntoView({behavior:"smooth"});return;}
+  var btn=this;btn.disabled=true;btn.textContent="جاري النشر…";
+  var chain=Promise.resolve();
+  Object.keys(pendingImages).forEach(function(path){
+    chain=chain.then(function(){return ghPut(path,pendingImages[path].base64,"admin: upload image "+path);});
+  });
+  chain=chain.then(function(){
+    return ghPut("products.json",b64encodeUtf8(JSON.stringify(data,null,2)),"admin: update catalog products");
+  });
+  removedImages.forEach(function(path){
+    if(pendingImages[path])return;
+    chain=chain.then(function(){return ghDelete(path).catch(function(){});});
+  });
+  chain.then(function(){
+    pendingImages={};removedImages=[];
+    status("تم النشر بنجاح. الموقع هيتحدّث خلال دقيقة تقريبًا.","ok");
+  }).catch(function(e){
+    status("النشر فشل: "+e.message+" — اتأكد إن المفتاح صح وصلاحيته Contents: Read and write على مستودع Bright-Catalog-.","err");
+  }).then(function(){btn.disabled=false;btn.textContent="حفظ ونشر على الموقع";});
+});
+
+/* ---------- load ---------- */
+refreshTokenState();
+fetch("products.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){
+  data=d;renderList();
+}).catch(function(){status("مقدرتش أحمّل بيانات المنتجات.","err");});
+</script>
+</body>
+</html>
