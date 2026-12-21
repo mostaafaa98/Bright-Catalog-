@@ -74,13 +74,6 @@ html[lang="ar"] .hero h1{font-family:'Amiri',serif;font-weight:700}
 .hero-photo img{width:100%;height:min(72vh,640px);object-fit:cover;object-position:center 38%;animation:drift 26s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.hero-photo img{animation:none}html{scroll-behavior:auto}}
-.hero-facts{display:flex;justify-content:center;gap:0;flex-wrap:wrap;margin:44px auto 0;max-width:900px}
-.hero-facts div{padding:6px 34px;text-align:center}
-.hero-facts div+div{border-inline-start:1px solid var(--line)}
-.hero-facts b{display:block;font-family:'Marcellus',serif;font-weight:400;font-size:30px;color:var(--brown)}
-html[lang="ar"] .hero-facts b{font-family:'Amiri',serif;font-weight:700}
-.hero-facts span{font-size:14px;color:var(--ink-soft)}
-@media(max-width:640px){.hero-facts div{padding:6px 16px}.hero-facts b{font-size:24px}}
 
 /* ---------- sections ---------- */
 section{padding:110px 0}
@@ -217,18 +210,13 @@ html[lang="ar"] .modal-body h3{font-family:'Amiri',serif;font-weight:700}
     </div>
     <div class="hero-photo">
       <figure><img src="images/hero-cones.svg" alt="Bright sewing thread cones in assorted colors" fetchpriority="high"></figure>
-      <div class="hero-facts">
-        <div><b>280+</b><span data-i18n="fact1">pearl cotton colors</span></div>
-        <div><b>100%</b><span data-i18n="fact2">Egyptian cotton ranges</span></div>
-        <div><b data-i18n="fact3b">Egypt</b><span data-i18n="fact3">manufactured and dyed in-house</span></div>
-      </div>
     </div>
   </div>
 
   <section id="catalog">
     <div class="wrap">
       <h2 data-i18n="catalogTitle">Product catalog</h2>
-      <p class="sub" data-i18n="catalogSub">Product lines across pearl cotton, crochet yarns, embroidery floss, linen, acrylic, macramé cords and sewing thread. Open any product for its full specifications.</p>
+      <p class="sub" data-i18n="catalogSub">Pearl cotton, crochet yarns, embroidery floss, linen, acrylic, macramé and sewing thread.</p>
       <div class="tools" id="chips"></div>
       <p class="count-line" id="countLine"></p>
       <div class="grid" id="grid"></div>
@@ -240,8 +228,7 @@ html[lang="ar"] .modal-body h3{font-family:'Amiri',serif;font-weight:700}
     <div class="wrap cols">
       <div>
         <h2 data-i18n="aboutTitle">About Bright</h2>
-        <p data-i18n="aboutP1">Bright Threads – Egypt manufactures and dyes Egyptian cotton yarns, acrylic yarns, embroidery and sewing threads, macramé cords and specialty yarns. Every production stage, from spinning to dyeing and packing, is carried out in our own factory.</p>
-        <p data-i18n="aboutP2">Our threads are made for distributors, wholesalers and workshops that need consistent quality, colorfast dyeing and reliable supply in commercial quantities.</p>
+        <p data-i18n="aboutP1">Bright Threads – Egypt manufactures and dyes Egyptian cotton yarns, acrylic yarns, embroidery and sewing threads, macramé cords and specialty yarns in its factory in 6th of October City.</p>
         <div class="facts">
           <div><span data-i18n="aboutF1k">Factory</span><b data-i18n="aboutF1v">3rd Industrial Zone, 6th of October City, Giza, Egypt</b></div>
           <div><span data-i18n="aboutF2k">Production</span><b data-i18n="aboutF2v">Manufacturing and dyeing in-house</b></div>
@@ -303,14 +290,12 @@ en:{brandSub:"Threads & Yarns — Egypt",navCatalog:"Catalog",navAbout:"About Br
  heroTitle:"Egyptian cotton, acrylic, linen, macramé and sewing threads",
  heroLead:"Bright for Threads & Yarns manufactures and dyes its threads in its own factory in 6th of October City, Egypt, and supplies distributors and wholesalers.",
  heroCta1:"Browse the catalog",heroCta2:"WhatsApp us",
- fact1:"pearl cotton colors",fact2:"Egyptian cotton ranges",fact3b:"Egypt",fact3:"manufactured and dyed in-house",
  catalogTitle:"Product catalog",
- catalogSub:"Product lines across pearl cotton, crochet yarns, embroidery floss, linen, acrylic, macramé cords and sewing thread. Open any product for its full specifications.",
+ catalogSub:"Pearl cotton, crochet yarns, embroidery floss, linen, acrylic, macramé and sewing thread.",
  searchPh:"Search products",empty:"No products match your search.",details:"View specifications",
  showing:function(n){return n===1?"Showing 1 product":"Showing "+n+" products"},
  aboutTitle:"About Bright",
- aboutP1:"Bright Threads – Egypt manufactures and dyes Egyptian cotton yarns, acrylic yarns, embroidery and sewing threads, macramé cords and specialty yarns. Every production stage, from spinning to dyeing and packing, is carried out in our own factory.",
- aboutP2:"Our threads are made for distributors, wholesalers and workshops that need consistent quality, colorfast dyeing and reliable supply in commercial quantities.",
+ aboutP1:"Bright Threads – Egypt manufactures and dyes Egyptian cotton yarns, acrylic yarns, embroidery and sewing threads, macramé cords and specialty yarns in its factory in 6th of October City.",
  aboutF1k:"Factory",aboutF1v:"3rd Industrial Zone, 6th of October City, Giza, Egypt",
  aboutF2k:"Production",aboutF2v:"Manufacturing and dyeing in-house",
  aboutF3k:"Ranges",aboutF3v:"Cotton, acrylic, linen, macramé, sewing thread",
@@ -329,14 +314,12 @@ ar:{brandSub:"للخيوط — مصر",navCatalog:"الكتالوج",navAbout:"�
  heroTitle:"خيوط القطن المصري والأكريليك والكتان والمكرمية وخيوط الحياكة",
  heroLead:"شركة برايت للخيوط تصنع وتصبغ خيوطها في مصنعها بمدينة 6 أكتوبر بمصر، وتورّد للموزعين وتجار الجملة.",
  heroCta1:"تصفح الكتالوج",heroCta2:"راسلنا واتساب",
- fact1:"لون كوتن بارليه",fact2:"قطن مصري",fact3b:"مصر",fact3:"تصنيع وصباغة داخل المصنع",
  catalogTitle:"كتالوج المنتجات",
- catalogSub:"خطوط إنتاج: كوتن بارليه، شلات كروشيه، خيوط تطريز، كتان، أكريليك، مكرمية وخيوط حياكة. افتح أي منتج لعرض مواصفاته الكاملة.",
+ catalogSub:"كوتن بارليه، شلات كروشيه، خيوط تطريز، كتان، أكريليك، مكرمية وخيوط حياكة.",
  searchPh:"ابحث عن منتج",empty:"لا توجد منتجات مطابقة لبحثك.",details:"عرض المواصفات",
  showing:function(n){return "عرض "+n+" منتج"},
  aboutTitle:"عن برايت",
- aboutP1:"شركة برايت للخيوط – مصر تصنع وتصبغ خيوط القطن المصري والأكريليك وخيوط التطريز والحياكة والمكرمية والخيوط الخاصة. جميع مراحل الإنتاج، من الغزل إلى الصباغة والتعبئة، تتم داخل مصنعنا.",
- aboutP2:"خيوطنا موجهة للموزعين وتجار الجملة والورش التي تحتاج جودة ثابتة وألوانًا لا تتغير وتوريدًا منتظمًا بكميات تجارية.",
+ aboutP1:"شركة برايت للخيوط – مصر تصنع وتصبغ خيوط القطن المصري والأكريليك وخيوط التطريز والحياكة والمكرمية والخيوط الخاصة في مصنعها بمدينة 6 أكتوبر.",
  aboutF1k:"المصنع",aboutF1v:"المنطقة الصناعية الثالثة، مدينة 6 أكتوبر، الجيزة، مصر",
  aboutF2k:"الإنتاج",aboutF2v:"تصنيع وصباغة داخل المصنع",
  aboutF3k:"المنتجات",aboutF3v:"قطن، أكريليك، كتان، مكرمية، خيوط حياكة",
@@ -446,7 +429,7 @@ function openModal(id){
   var rows = d.specs.map(function(r){ return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td></tr>"; }).join("");
   var thumbs = gallery.length > 1
     ? '<div class="thumbs">'+gallery.map(function(g,i){
-        return '<button type="button" data-idx="'+i+'" class="'+(i===0?"active":"")+'"><img src="'+g.src+'" alt="'+escHtml(g.code||"")+'" loading="lazy">'
+        return '<button type="button" data-idx="'+i+'" class="'+(i===0?"active":"")+'"><img data-src="'+g.src+'" alt="'+escHtml(g.code||"")+'" loading="lazy" decoding="async">'
           + (g.code ? '<span class="tcode">'+escHtml(g.code)+'</span>' : '') + '</button>';
       }).join("")+'</div>'
     : "";
@@ -479,13 +462,24 @@ function openModal(id){
     document.getElementById("modalMain").src = gallery[gi].src;
     var gc = document.getElementById("galCode");
     if(gc){ gc.textContent = gallery[gi].code || ""; gc.style.display = gallery[gi].code ? "" : "none"; }
-    th.forEach(function(x,i){ x.classList.toggle("active", i===gi); });
+    th.forEach(function(x,i){ x.classList.toggle("active", i===gi); }); if(th[gi]) th[gi].scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});
     var c = document.getElementById("galCount");
     if(c) c.textContent = (gi+1) + " / " + gallery.length;
   }
   th.forEach(function(b){
     b.addEventListener("click", function(){ showImg(parseInt(b.getAttribute("data-idx"),10)); });
   });
+  var thumbBox = document.querySelector(".thumbs");
+  if(thumbBox && "IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ var im=en.target; im.src=im.getAttribute("data-src"); io.unobserve(im); }
+      });
+    }, {root: thumbBox, rootMargin: "0px 400px"});
+    thumbBox.querySelectorAll("img[data-src]").forEach(function(im){ io.observe(im); });
+  } else if(thumbBox){
+    thumbBox.querySelectorAll("img[data-src]").forEach(function(im){ im.src=im.getAttribute("data-src"); });
+  }
   var gp = document.getElementById("galPrev"), gn = document.getElementById("galNext");
   if(gp) gp.addEventListener("click", function(){ showImg(gi-1); });
   if(gn) gn.addEventListener("click", function(){ showImg(gi+1); });

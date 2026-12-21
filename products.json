@@ -37,7 +37,603 @@
       "cat": "pearl",
       "img": "images/pearl-cotton.svg",
       "imgs": [
-        "images/pearl-cotton.svg"
+        "images/pearl-cotton.svg",
+        {
+          "src": "images/pearl-cotton/Color-Chart-1.svg",
+          "code": "Color Chart 1"
+        },
+        {
+          "src": "images/pearl-cotton/Color-Chart-2.svg",
+          "code": "Color Chart 2"
+        },
+        {
+          "src": "images/pearl-cotton/Color-Chart-3.svg",
+          "code": "Color Chart 3"
+        },
+        {
+          "src": "images/pearl-cotton/007.svg",
+          "code": "007"
+        },
+        {
+          "src": "images/pearl-cotton/010.svg",
+          "code": "010"
+        },
+        {
+          "src": "images/pearl-cotton/012.svg",
+          "code": "012"
+        },
+        {
+          "src": "images/pearl-cotton/015.svg",
+          "code": "015"
+        },
+        {
+          "src": "images/pearl-cotton/020.svg",
+          "code": "020"
+        },
+        {
+          "src": "images/pearl-cotton/021.svg",
+          "code": "021"
+        },
+        {
+          "src": "images/pearl-cotton/024.svg",
+          "code": "024"
+        },
+        {
+          "src": "images/pearl-cotton/025.svg",
+          "code": "025"
+        },
+        {
+          "src": "images/pearl-cotton/027.svg",
+          "code": "027"
+        },
+        {
+          "src": "images/pearl-cotton/029.svg",
+          "code": "029"
+        },
+        {
+          "src": "images/pearl-cotton/035.svg",
+          "code": "035"
+        },
+        {
+          "src": "images/pearl-cotton/037.svg",
+          "code": "037"
+        },
+        {
+          "src": "images/pearl-cotton/038.svg",
+          "code": "038"
+        },
+        {
+          "src": "images/pearl-cotton/039.svg",
+          "code": "039"
+        },
+        {
+          "src": "images/pearl-cotton/104.svg",
+          "code": "104"
+        },
+        {
+          "src": "images/pearl-cotton/205.svg",
+          "code": "205"
+        },
+        {
+          "src": "images/pearl-cotton/207.svg",
+          "code": "207"
+        },
+        {
+          "src": "images/pearl-cotton/230.svg",
+          "code": "230"
+        },
+        {
+          "src": "images/pearl-cotton/320.svg",
+          "code": "320"
+        },
+        {
+          "src": "images/pearl-cotton/330.svg",
+          "code": "330"
+        },
+        {
+          "src": "images/pearl-cotton/415.svg",
+          "code": "415"
+        },
+        {
+          "src": "images/pearl-cotton/425.svg",
+          "code": "425"
+        },
+        {
+          "src": "images/pearl-cotton/460.svg",
+          "code": "460"
+        },
+        {
+          "src": "images/pearl-cotton/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/pearl-cotton/610.svg",
+          "code": "610"
+        },
+        {
+          "src": "images/pearl-cotton/628.svg",
+          "code": "628"
+        },
+        {
+          "src": "images/pearl-cotton/645.svg",
+          "code": "645"
+        },
+        {
+          "src": "images/pearl-cotton/720.svg",
+          "code": "720"
+        },
+        {
+          "src": "images/pearl-cotton/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/pearl-cotton/4000.svg",
+          "code": "4000"
+        },
+        {
+          "src": "images/pearl-cotton/6000.svg",
+          "code": "6000"
+        },
+        {
+          "src": "images/pearl-cotton/6500.svg",
+          "code": "6500"
+        },
+        {
+          "src": "images/pearl-cotton/7000.svg",
+          "code": "7000"
+        },
+        {
+          "src": "images/pearl-cotton/8000.svg",
+          "code": "8000"
+        },
+        {
+          "src": "images/pearl-cotton/A102.svg",
+          "code": "A102"
+        },
+        {
+          "src": "images/pearl-cotton/A103.svg",
+          "code": "A103"
+        },
+        {
+          "src": "images/pearl-cotton/A105.svg",
+          "code": "A105"
+        },
+        {
+          "src": "images/pearl-cotton/A106.svg",
+          "code": "A106"
+        },
+        {
+          "src": "images/pearl-cotton/A107.svg",
+          "code": "A107"
+        },
+        {
+          "src": "images/pearl-cotton/A108.svg",
+          "code": "A108"
+        },
+        {
+          "src": "images/pearl-cotton/A111.svg",
+          "code": "A111"
+        },
+        {
+          "src": "images/pearl-cotton/A119.svg",
+          "code": "A119"
+        },
+        {
+          "src": "images/pearl-cotton/A120.svg",
+          "code": "A120"
+        },
+        {
+          "src": "images/pearl-cotton/A122.svg",
+          "code": "A122"
+        },
+        {
+          "src": "images/pearl-cotton/A123.svg",
+          "code": "A123"
+        },
+        {
+          "src": "images/pearl-cotton/AB298.svg",
+          "code": "AB298"
+        },
+        {
+          "src": "images/pearl-cotton/AB366.svg",
+          "code": "AB366"
+        },
+        {
+          "src": "images/pearl-cotton/AB367.svg",
+          "code": "AB367"
+        },
+        {
+          "src": "images/pearl-cotton/B18.svg",
+          "code": "B18"
+        },
+        {
+          "src": "images/pearl-cotton/B165.svg",
+          "code": "B165"
+        },
+        {
+          "src": "images/pearl-cotton/B223.svg",
+          "code": "B223"
+        },
+        {
+          "src": "images/pearl-cotton/B224.svg",
+          "code": "B224"
+        },
+        {
+          "src": "images/pearl-cotton/B230.svg",
+          "code": "B230"
+        },
+        {
+          "src": "images/pearl-cotton/B307.svg",
+          "code": "B307"
+        },
+        {
+          "src": "images/pearl-cotton/B320.svg",
+          "code": "B320"
+        },
+        {
+          "src": "images/pearl-cotton/B321.svg",
+          "code": "B321"
+        },
+        {
+          "src": "images/pearl-cotton/B353.svg",
+          "code": "B353"
+        },
+        {
+          "src": "images/pearl-cotton/B368.svg",
+          "code": "B368"
+        },
+        {
+          "src": "images/pearl-cotton/B420.svg",
+          "code": "B420"
+        },
+        {
+          "src": "images/pearl-cotton/B435.svg",
+          "code": "B435"
+        },
+        {
+          "src": "images/pearl-cotton/B436.svg",
+          "code": "B436"
+        },
+        {
+          "src": "images/pearl-cotton/B469.svg",
+          "code": "B469"
+        },
+        {
+          "src": "images/pearl-cotton/B517.svg",
+          "code": "B517"
+        },
+        {
+          "src": "images/pearl-cotton/B552.svg",
+          "code": "B552"
+        },
+        {
+          "src": "images/pearl-cotton/B581.svg",
+          "code": "B581"
+        },
+        {
+          "src": "images/pearl-cotton/B600.svg",
+          "code": "B600"
+        },
+        {
+          "src": "images/pearl-cotton/B604.svg",
+          "code": "B604"
+        },
+        {
+          "src": "images/pearl-cotton/B605.svg",
+          "code": "B605"
+        },
+        {
+          "src": "images/pearl-cotton/B606.svg",
+          "code": "B606"
+        },
+        {
+          "src": "images/pearl-cotton/B726.svg",
+          "code": "B726"
+        },
+        {
+          "src": "images/pearl-cotton/B727.svg",
+          "code": "B727"
+        },
+        {
+          "src": "images/pearl-cotton/B781.svg",
+          "code": "B781"
+        },
+        {
+          "src": "images/pearl-cotton/B782.svg",
+          "code": "B782"
+        },
+        {
+          "src": "images/pearl-cotton/B783.svg",
+          "code": "B783"
+        },
+        {
+          "src": "images/pearl-cotton/B798.svg",
+          "code": "B798"
+        },
+        {
+          "src": "images/pearl-cotton/B815.svg",
+          "code": "B815"
+        },
+        {
+          "src": "images/pearl-cotton/B816.svg",
+          "code": "B816"
+        },
+        {
+          "src": "images/pearl-cotton/B817.svg",
+          "code": "B817"
+        },
+        {
+          "src": "images/pearl-cotton/B905.svg",
+          "code": "B905"
+        },
+        {
+          "src": "images/pearl-cotton/B922.svg",
+          "code": "B922"
+        },
+        {
+          "src": "images/pearl-cotton/B946.svg",
+          "code": "B946"
+        },
+        {
+          "src": "images/pearl-cotton/B957.svg",
+          "code": "B957"
+        },
+        {
+          "src": "images/pearl-cotton/B973.svg",
+          "code": "B973"
+        },
+        {
+          "src": "images/pearl-cotton/B3325.svg",
+          "code": "B3325"
+        },
+        {
+          "src": "images/pearl-cotton/B3326.svg",
+          "code": "B3326"
+        },
+        {
+          "src": "images/pearl-cotton/B3328.svg",
+          "code": "B3328"
+        },
+        {
+          "src": "images/pearl-cotton/B3687.svg",
+          "code": "B3687"
+        },
+        {
+          "src": "images/pearl-cotton/B3801.svg",
+          "code": "B3801"
+        },
+        {
+          "src": "images/pearl-cotton/B3834.svg",
+          "code": "B3834"
+        },
+        {
+          "src": "images/pearl-cotton/Background.svg",
+          "code": "Background"
+        },
+        {
+          "src": "images/pearl-cotton/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/pearl-cotton/D169.svg",
+          "code": "D169"
+        },
+        {
+          "src": "images/pearl-cotton/D209.svg",
+          "code": "D209"
+        },
+        {
+          "src": "images/pearl-cotton/D211.svg",
+          "code": "D211"
+        },
+        {
+          "src": "images/pearl-cotton/D512.svg",
+          "code": "D512"
+        },
+        {
+          "src": "images/pearl-cotton/D955.svg",
+          "code": "D955"
+        },
+        {
+          "src": "images/pearl-cotton/ECRU.svg",
+          "code": "ECRU"
+        },
+        {
+          "src": "images/pearl-cotton/M50.svg",
+          "code": "M50"
+        },
+        {
+          "src": "images/pearl-cotton/M52.svg",
+          "code": "M52"
+        },
+        {
+          "src": "images/pearl-cotton/M53.svg",
+          "code": "M53"
+        },
+        {
+          "src": "images/pearl-cotton/M54.svg",
+          "code": "M54"
+        },
+        {
+          "src": "images/pearl-cotton/M55.svg",
+          "code": "M55"
+        },
+        {
+          "src": "images/pearl-cotton/M56.svg",
+          "code": "M56"
+        },
+        {
+          "src": "images/pearl-cotton/M57.svg",
+          "code": "M57"
+        },
+        {
+          "src": "images/pearl-cotton/M58.svg",
+          "code": "M58"
+        },
+        {
+          "src": "images/pearl-cotton/M70.svg",
+          "code": "M70"
+        },
+        {
+          "src": "images/pearl-cotton/S57.svg",
+          "code": "S57"
+        },
+        {
+          "src": "images/pearl-cotton/S75.svg",
+          "code": "S75"
+        },
+        {
+          "src": "images/pearl-cotton/S500.svg",
+          "code": "S500"
+        },
+        {
+          "src": "images/pearl-cotton/S501.svg",
+          "code": "S501"
+        },
+        {
+          "src": "images/pearl-cotton/S502.svg",
+          "code": "S502"
+        },
+        {
+          "src": "images/pearl-cotton/S503.svg",
+          "code": "S503"
+        },
+        {
+          "src": "images/pearl-cotton/S504.svg",
+          "code": "S504"
+        },
+        {
+          "src": "images/pearl-cotton/S505.svg",
+          "code": "S505"
+        },
+        {
+          "src": "images/pearl-cotton/S506.svg",
+          "code": "S506"
+        },
+        {
+          "src": "images/pearl-cotton/S507.svg",
+          "code": "S507"
+        },
+        {
+          "src": "images/pearl-cotton/S508.svg",
+          "code": "S508"
+        },
+        {
+          "src": "images/pearl-cotton/S509.svg",
+          "code": "S509"
+        },
+        {
+          "src": "images/pearl-cotton/S510.svg",
+          "code": "S510"
+        },
+        {
+          "src": "images/pearl-cotton/S511.svg",
+          "code": "S511"
+        },
+        {
+          "src": "images/pearl-cotton/S513.svg",
+          "code": "S513"
+        },
+        {
+          "src": "images/pearl-cotton/S514.svg",
+          "code": "S514"
+        },
+        {
+          "src": "images/pearl-cotton/S515.svg",
+          "code": "S515"
+        },
+        {
+          "src": "images/pearl-cotton/S516.svg",
+          "code": "S516"
+        },
+        {
+          "src": "images/pearl-cotton/S517.svg",
+          "code": "S517"
+        },
+        {
+          "src": "images/pearl-cotton/S518.svg",
+          "code": "S518"
+        },
+        {
+          "src": "images/pearl-cotton/S519.svg",
+          "code": "S519"
+        },
+        {
+          "src": "images/pearl-cotton/S520.svg",
+          "code": "S520"
+        },
+        {
+          "src": "images/pearl-cotton/S521.svg",
+          "code": "S521"
+        },
+        {
+          "src": "images/pearl-cotton/S523.svg",
+          "code": "S523"
+        },
+        {
+          "src": "images/pearl-cotton/S524.svg",
+          "code": "S524"
+        },
+        {
+          "src": "images/pearl-cotton/S525.svg",
+          "code": "S525"
+        },
+        {
+          "src": "images/pearl-cotton/S526.svg",
+          "code": "S526"
+        },
+        {
+          "src": "images/pearl-cotton/S527.svg",
+          "code": "S527"
+        },
+        {
+          "src": "images/pearl-cotton/S528.svg",
+          "code": "S528"
+        },
+        {
+          "src": "images/pearl-cotton/S529.svg",
+          "code": "S529"
+        },
+        {
+          "src": "images/pearl-cotton/S530.svg",
+          "code": "S530"
+        },
+        {
+          "src": "images/pearl-cotton/S531.svg",
+          "code": "S531"
+        },
+        {
+          "src": "images/pearl-cotton/S532.svg",
+          "code": "S532"
+        },
+        {
+          "src": "images/pearl-cotton/S556.svg",
+          "code": "S556"
+        },
+        {
+          "src": "images/pearl-cotton/S557.svg",
+          "code": "S557"
+        },
+        {
+          "src": "images/pearl-cotton/S562.svg",
+          "code": "S562"
+        },
+        {
+          "src": "images/pearl-cotton/S563.svg",
+          "code": "S563"
+        },
+        {
+          "src": "images/pearl-cotton/S564.svg",
+          "code": "S564"
+        },
+        {
+          "src": "images/pearl-cotton/S775.svg",
+          "code": "S775"
+        },
+        {
+          "src": "images/pearl-cotton/WHITE.svg",
+          "code": "WHITE"
+        }
       ],
       "en": {
         "name": "Bright Pearl Cotton – Size 8",
@@ -109,11 +705,718 @@
       }
     },
     {
+      "id": 13,
+      "cat": "pearl",
+      "img": "images/pearl-cotton/BJ52.svg",
+      "imgs": [
+        {
+          "src": "images/pearl-cotton/BJ52.svg",
+          "code": "BJ52"
+        },
+        {
+          "src": "images/pearl-cotton/BJ107.svg",
+          "code": "BJ107"
+        },
+        {
+          "src": "images/pearl-cotton/BJ115.svg",
+          "code": "BJ115"
+        },
+        {
+          "src": "images/pearl-cotton/BJ116.svg",
+          "code": "BJ116"
+        },
+        {
+          "src": "images/pearl-cotton/BJD90.svg",
+          "code": "BJD90"
+        },
+        {
+          "src": "images/pearl-cotton/J002.svg",
+          "code": "J002"
+        },
+        {
+          "src": "images/pearl-cotton/J004.svg",
+          "code": "J004"
+        },
+        {
+          "src": "images/pearl-cotton/J005.svg",
+          "code": "J005"
+        },
+        {
+          "src": "images/pearl-cotton/J006.svg",
+          "code": "J006"
+        },
+        {
+          "src": "images/pearl-cotton/J007.svg",
+          "code": "J007"
+        },
+        {
+          "src": "images/pearl-cotton/J115.svg",
+          "code": "J115"
+        },
+        {
+          "src": "images/pearl-cotton/JB505.svg",
+          "code": "JB505"
+        },
+        {
+          "src": "images/pearl-cotton/JD53.svg",
+          "code": "JD53"
+        },
+        {
+          "src": "images/pearl-cotton/JD69.svg",
+          "code": "JD69"
+        },
+        {
+          "src": "images/pearl-cotton/JD99.svg",
+          "code": "JD99"
+        },
+        {
+          "src": "images/pearl-cotton/JD111.svg",
+          "code": "JD111"
+        },
+        {
+          "src": "images/pearl-cotton/JD121.svg",
+          "code": "JD121"
+        },
+        {
+          "src": "images/pearl-cotton/JD125.svg",
+          "code": "JD125"
+        },
+        {
+          "src": "images/pearl-cotton/JS003.svg",
+          "code": "JS003"
+        },
+        {
+          "src": "images/pearl-cotton/JS101.svg",
+          "code": "JS101"
+        },
+        {
+          "src": "images/pearl-cotton/JS105.svg",
+          "code": "JS105"
+        }
+      ],
+      "en": {
+        "name": "Bright Pearl Cotton – Variegated (Janjah)",
+        "key": "100% Egyptian cotton, box of 10 balls, variegated colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton, long staple"
+          ],
+          [
+            "Size",
+            "8 (8wt), 2-ply, non-divisible"
+          ],
+          [
+            "Finish",
+            "Double gassed and double mercerized for a pearl sheen"
+          ],
+          [
+            "Dyeing",
+            "European dyes, 100% colorfast"
+          ],
+          [
+            "Packing",
+            "Box of 10 balls, 100 g total"
+          ],
+          [
+            "Ball",
+            "10 g, 80 m / 87 yd"
+          ],
+          [
+            "Colors",
+            "Variegated (multicolor) shades — J / BJ color codes"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "علب برايت كوتن بارليه – جنجاه",
+        "key": "قطن مصري 100%، علبة 10 بكرات، ألوان جنجاه",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، تيلة طويلة"
+          ],
+          [
+            "المقاس",
+            "سمك الخيط 8، طبقتين"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة، ألوان ثابتة"
+          ],
+          [
+            "التعبئة",
+            "علبة تحتوي على 10 بكرات"
+          ],
+          [
+            "البكرة",
+            "10 جرام، طول الخيط 80 متر"
+          ],
+          [
+            "الألوان",
+            "ألوان جنجاه متعددة الدرجات — أكواد J / BJ"
+          ]
+        ]
+      }
+    },
+    {
       "id": 2,
       "cat": "pearl",
       "img": "images/fine-pearl-cotton.svg",
       "imgs": [
-        "images/fine-pearl-cotton.svg"
+        "images/fine-pearl-cotton.svg",
+        {
+          "src": "images/fine-pearl-cotton/Color-Chart-1.svg",
+          "code": "Color Chart 1"
+        },
+        {
+          "src": "images/fine-pearl-cotton/Color-Chart-2.svg",
+          "code": "Color Chart 2"
+        },
+        {
+          "src": "images/fine-pearl-cotton/Color-Chart-3.svg",
+          "code": "Color Chart 3"
+        },
+        {
+          "src": "images/fine-pearl-cotton/009.svg",
+          "code": "009"
+        },
+        {
+          "src": "images/fine-pearl-cotton/010.svg",
+          "code": "010"
+        },
+        {
+          "src": "images/fine-pearl-cotton/012.svg",
+          "code": "012"
+        },
+        {
+          "src": "images/fine-pearl-cotton/012_2.svg",
+          "code": "012_2"
+        },
+        {
+          "src": "images/fine-pearl-cotton/019.svg",
+          "code": "019"
+        },
+        {
+          "src": "images/fine-pearl-cotton/029.svg",
+          "code": "029"
+        },
+        {
+          "src": "images/fine-pearl-cotton/035.svg",
+          "code": "035"
+        },
+        {
+          "src": "images/fine-pearl-cotton/215.svg",
+          "code": "215"
+        },
+        {
+          "src": "images/fine-pearl-cotton/320.svg",
+          "code": "320"
+        },
+        {
+          "src": "images/fine-pearl-cotton/425.svg",
+          "code": "425"
+        },
+        {
+          "src": "images/fine-pearl-cotton/628.svg",
+          "code": "628"
+        },
+        {
+          "src": "images/fine-pearl-cotton/645.svg",
+          "code": "645"
+        },
+        {
+          "src": "images/fine-pearl-cotton/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/fine-pearl-cotton/4000.svg",
+          "code": "4000"
+        },
+        {
+          "src": "images/fine-pearl-cotton/A104.svg",
+          "code": "A104"
+        },
+        {
+          "src": "images/fine-pearl-cotton/A106.svg",
+          "code": "A106"
+        },
+        {
+          "src": "images/fine-pearl-cotton/A107.svg",
+          "code": "A107"
+        },
+        {
+          "src": "images/fine-pearl-cotton/A117.svg",
+          "code": "A117"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB22.svg",
+          "code": "AB22"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB46.svg",
+          "code": "AB46"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB47.svg",
+          "code": "AB47"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB072.svg",
+          "code": "AB072"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB96.svg",
+          "code": "AB96"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB230.svg",
+          "code": "AB230"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB291.svg",
+          "code": "AB291"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB298.svg",
+          "code": "AB298"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB305.svg",
+          "code": "AB305"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB306.svg",
+          "code": "AB306"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB366.svg",
+          "code": "AB366"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB367.svg",
+          "code": "AB367"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB877.svg",
+          "code": "AB877"
+        },
+        {
+          "src": "images/fine-pearl-cotton/AB879.svg",
+          "code": "AB879"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B35.svg",
+          "code": "B35"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B154.svg",
+          "code": "B154"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B223.svg",
+          "code": "B223"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B224.svg",
+          "code": "B224"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B230.svg",
+          "code": "B230"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B311.svg",
+          "code": "B311"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B316.svg",
+          "code": "B316"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B319.svg",
+          "code": "B319"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B321.svg",
+          "code": "B321"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B351.svg",
+          "code": "B351"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B352.svg",
+          "code": "B352"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B353.svg",
+          "code": "B353"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B367.svg",
+          "code": "B367"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B368.svg",
+          "code": "B368"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B420.svg",
+          "code": "B420"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B434.svg",
+          "code": "B434"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B435.svg",
+          "code": "B435"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B436.svg",
+          "code": "B436"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B445.svg",
+          "code": "B445"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B469.svg",
+          "code": "B469"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B471.svg",
+          "code": "B471"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B517.svg",
+          "code": "B517"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B550.svg",
+          "code": "B550"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B552.svg",
+          "code": "B552"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B553.svg",
+          "code": "B553"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B554.svg",
+          "code": "B554"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B580.svg",
+          "code": "B580"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B581.svg",
+          "code": "B581"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B600.svg",
+          "code": "B600"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B602.svg",
+          "code": "B602"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B603.svg",
+          "code": "B603"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B604.svg",
+          "code": "B604"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B605.svg",
+          "code": "B605"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B666.svg",
+          "code": "B666"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B718.svg",
+          "code": "B718"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B726.svg",
+          "code": "B726"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B727.svg",
+          "code": "B727"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B740.svg",
+          "code": "B740"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B742.svg",
+          "code": "B742"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B743.svg",
+          "code": "B743"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B744.svg",
+          "code": "B744"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B745.svg",
+          "code": "B745"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B781.svg",
+          "code": "B781"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B782.svg",
+          "code": "B782"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B783.svg",
+          "code": "B783"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B798.svg",
+          "code": "B798"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B799.svg",
+          "code": "B799"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B809.svg",
+          "code": "B809"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B814.svg",
+          "code": "B814"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B815.svg",
+          "code": "B815"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B816.svg",
+          "code": "B816"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B817.svg",
+          "code": "B817"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B820.svg",
+          "code": "B820"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B823.svg",
+          "code": "B823"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B841.svg",
+          "code": "B841"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B890.svg",
+          "code": "B890"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B900.svg",
+          "code": "B900"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B904.svg",
+          "code": "B904"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B905.svg",
+          "code": "B905"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B906.svg",
+          "code": "B906"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B915.svg",
+          "code": "B915"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B919.svg",
+          "code": "B919"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B920.svg",
+          "code": "B920"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B921.svg",
+          "code": "B921"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B922.svg",
+          "code": "B922"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B938.svg",
+          "code": "B938"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B943.svg",
+          "code": "B943"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B946.svg",
+          "code": "B946"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B972.svg",
+          "code": "B972"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B991.svg",
+          "code": "B991"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3325.svg",
+          "code": "B3325"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3326.svg",
+          "code": "B3326"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3328.svg",
+          "code": "B3328"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3345.svg",
+          "code": "B3345"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3346.svg",
+          "code": "B3346"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3607.svg",
+          "code": "B3607"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3608.svg",
+          "code": "B3608"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3687.svg",
+          "code": "B3687"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3688.svg",
+          "code": "B3688"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3821.svg",
+          "code": "B3821"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3834.svg",
+          "code": "B3834"
+        },
+        {
+          "src": "images/fine-pearl-cotton/B3835.svg",
+          "code": "B3835"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BNB.svg",
+          "code": "BNB"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BS510.svg",
+          "code": "BS510"
+        },
+        {
+          "src": "images/fine-pearl-cotton/D169.svg",
+          "code": "D169"
+        },
+        {
+          "src": "images/fine-pearl-cotton/D209.svg",
+          "code": "D209"
+        },
+        {
+          "src": "images/fine-pearl-cotton/ECRU.svg",
+          "code": "ECRU"
+        },
+        {
+          "src": "images/fine-pearl-cotton/M50.svg",
+          "code": "M50"
+        },
+        {
+          "src": "images/fine-pearl-cotton/M54.svg",
+          "code": "M54"
+        },
+        {
+          "src": "images/fine-pearl-cotton/M58.svg",
+          "code": "M58"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S501.svg",
+          "code": "S501"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S502.svg",
+          "code": "S502"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S503.svg",
+          "code": "S503"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S505.svg",
+          "code": "S505"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S508.svg",
+          "code": "S508"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S512.svg",
+          "code": "S512"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S514.svg",
+          "code": "S514"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S517.svg",
+          "code": "S517"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S520.svg",
+          "code": "S520"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S522.svg",
+          "code": "S522"
+        },
+        {
+          "src": "images/fine-pearl-cotton/S563.svg",
+          "code": "S563"
+        },
+        {
+          "src": "images/fine-pearl-cotton/WHITE.svg",
+          "code": "WHITE"
+        }
       ],
       "en": {
         "name": "Bright Fine Pearl Cotton (Ahrame)",
@@ -185,11 +1488,270 @@
       }
     },
     {
+      "id": 14,
+      "cat": "pearl",
+      "img": "images/fine-pearl-cotton/BJ115.svg",
+      "imgs": [
+        {
+          "src": "images/fine-pearl-cotton/BJ115.svg",
+          "code": "BJ115"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BJ116.svg",
+          "code": "BJ116"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BJ120.svg",
+          "code": "BJ120"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BJ505.svg",
+          "code": "BJ505"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BJD90.svg",
+          "code": "BJD90"
+        },
+        {
+          "src": "images/fine-pearl-cotton/BJD92.svg",
+          "code": "BJD92"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J002.svg",
+          "code": "J002"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J51.svg",
+          "code": "J51"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J52.svg",
+          "code": "J52"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J67.svg",
+          "code": "J67"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J107.svg",
+          "code": "J107"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J111.svg",
+          "code": "J111"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J121.svg",
+          "code": "J121"
+        },
+        {
+          "src": "images/fine-pearl-cotton/J667.svg",
+          "code": "J667"
+        },
+        {
+          "src": "images/fine-pearl-cotton/JS003.svg",
+          "code": "JS003"
+        }
+      ],
+      "en": {
+        "name": "Bright Fine Pearl Cotton – Variegated (Janjah)",
+        "key": "One grade finer than standard Bright, variegated colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian cotton, long staple"
+          ],
+          [
+            "Size",
+            "8, one grade finer than standard Bright, 2-ply"
+          ],
+          [
+            "Finish",
+            "Double gassed and double mercerized, non-divisible"
+          ],
+          [
+            "Dyeing",
+            "European dyes, 100% colorfast"
+          ],
+          [
+            "Packing",
+            "Box of 10 balls, 100 g total"
+          ],
+          [
+            "Ball",
+            "10 g, 80 m / 87 yd"
+          ],
+          [
+            "Colors",
+            "Variegated (multicolor) shades — J / BJ color codes"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "علب فاين كوتن بارليه «الأهرام» – جنجاه",
+        "key": "أدق وأرفع درجة من علب برايت، ألوان جنجاه",
+        "specs": [
+          [
+            "الخامة",
+            "قطن مصري 100%، طبقتين"
+          ],
+          [
+            "المقاس",
+            "سمك الخيط 8، أدق وأرفع درجة من علب برايت"
+          ],
+          [
+            "التجهيز",
+            "محرر، مما يكسبه نعومة ومتانة ولمعان"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة"
+          ],
+          [
+            "التعبئة",
+            "علبة تحتوي على 10 بكرات"
+          ],
+          [
+            "البكرة",
+            "10 جرام، طول الخيط 90 متر"
+          ],
+          [
+            "الألوان",
+            "ألوان جنجاه متعددة الدرجات — أكواد J / BJ"
+          ]
+        ]
+      }
+    },
+    {
       "id": 3,
       "cat": "cottonish",
       "img": "images/cottonish-plus.svg",
       "imgs": [
-        "images/cottonish-plus.svg"
+        "images/cottonish-plus.svg",
+        {
+          "src": "images/cottonish-plus/Color-Chart-1.svg",
+          "code": "Color Chart 1"
+        },
+        {
+          "src": "images/cottonish-plus/Color-Chart-2.svg",
+          "code": "Color Chart 2"
+        },
+        {
+          "src": "images/cottonish-plus/021.svg",
+          "code": "021"
+        },
+        {
+          "src": "images/cottonish-plus/024.svg",
+          "code": "024"
+        },
+        {
+          "src": "images/cottonish-plus/026.svg",
+          "code": "026"
+        },
+        {
+          "src": "images/cottonish-plus/035.svg",
+          "code": "035"
+        },
+        {
+          "src": "images/cottonish-plus/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/cottonish-plus/645.svg",
+          "code": "645"
+        },
+        {
+          "src": "images/cottonish-plus/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/cottonish-plus/7000.svg",
+          "code": "7000"
+        },
+        {
+          "src": "images/cottonish-plus/A109.svg",
+          "code": "A109"
+        },
+        {
+          "src": "images/cottonish-plus/A122.svg",
+          "code": "A122"
+        },
+        {
+          "src": "images/cottonish-plus/A123.svg",
+          "code": "A123"
+        },
+        {
+          "src": "images/cottonish-plus/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/cottonish-plus/D520.svg",
+          "code": "D520"
+        },
+        {
+          "src": "images/cottonish-plus/D3836.svg",
+          "code": "D3836"
+        },
+        {
+          "src": "images/cottonish-plus/M51.svg",
+          "code": "M51"
+        },
+        {
+          "src": "images/cottonish-plus/M57.svg",
+          "code": "M57"
+        },
+        {
+          "src": "images/cottonish-plus/OFFWHITE.svg",
+          "code": "OFFWHITE"
+        },
+        {
+          "src": "images/cottonish-plus/S501.svg",
+          "code": "S501"
+        },
+        {
+          "src": "images/cottonish-plus/S505.svg",
+          "code": "S505"
+        },
+        {
+          "src": "images/cottonish-plus/S507.svg",
+          "code": "S507"
+        },
+        {
+          "src": "images/cottonish-plus/S516.svg",
+          "code": "S516"
+        },
+        {
+          "src": "images/cottonish-plus/S518.svg",
+          "code": "S518"
+        },
+        {
+          "src": "images/cottonish-plus/S525.svg",
+          "code": "S525"
+        },
+        {
+          "src": "images/cottonish-plus/S526.svg",
+          "code": "S526"
+        },
+        {
+          "src": "images/cottonish-plus/S527.svg",
+          "code": "S527"
+        },
+        {
+          "src": "images/cottonish-plus/S529.svg",
+          "code": "S529"
+        },
+        {
+          "src": "images/cottonish-plus/S532.svg",
+          "code": "S532"
+        },
+        {
+          "src": "images/cottonish-plus/S541.svg",
+          "code": "S541"
+        },
+        {
+          "src": "images/cottonish-plus/WHITE.svg",
+          "code": "WHITE"
+        }
       ],
       "en": {
         "name": "Bright Cottonish Plus",
@@ -253,7 +1815,363 @@
       "cat": "cottonish",
       "img": "images/cottonish-super-plus.svg",
       "imgs": [
-        "images/cottonish-super-plus.svg"
+        "images/cottonish-super-plus.svg",
+        {
+          "src": "images/cottonish-super-plus/Color-Chart-1.svg",
+          "code": "Color Chart 1"
+        },
+        {
+          "src": "images/cottonish-super-plus/Color-Chart-2.svg",
+          "code": "Color Chart 2"
+        },
+        {
+          "src": "images/cottonish-super-plus/Color-Chart-3.svg",
+          "code": "Color Chart 3"
+        },
+        {
+          "src": "images/cottonish-super-plus/012.svg",
+          "code": "012"
+        },
+        {
+          "src": "images/cottonish-super-plus/013.svg",
+          "code": "013"
+        },
+        {
+          "src": "images/cottonish-super-plus/014.svg",
+          "code": "014"
+        },
+        {
+          "src": "images/cottonish-super-plus/017.svg",
+          "code": "017"
+        },
+        {
+          "src": "images/cottonish-super-plus/021.svg",
+          "code": "021"
+        },
+        {
+          "src": "images/cottonish-super-plus/024.svg",
+          "code": "024"
+        },
+        {
+          "src": "images/cottonish-super-plus/025.svg",
+          "code": "025"
+        },
+        {
+          "src": "images/cottonish-super-plus/026.svg",
+          "code": "026"
+        },
+        {
+          "src": "images/cottonish-super-plus/028.svg",
+          "code": "028"
+        },
+        {
+          "src": "images/cottonish-super-plus/035.svg",
+          "code": "035"
+        },
+        {
+          "src": "images/cottonish-super-plus/037.svg",
+          "code": "037"
+        },
+        {
+          "src": "images/cottonish-super-plus/038.svg",
+          "code": "038"
+        },
+        {
+          "src": "images/cottonish-super-plus/039.svg",
+          "code": "039"
+        },
+        {
+          "src": "images/cottonish-super-plus/104.svg",
+          "code": "104"
+        },
+        {
+          "src": "images/cottonish-super-plus/205.svg",
+          "code": "205"
+        },
+        {
+          "src": "images/cottonish-super-plus/215.svg",
+          "code": "215"
+        },
+        {
+          "src": "images/cottonish-super-plus/230.svg",
+          "code": "230"
+        },
+        {
+          "src": "images/cottonish-super-plus/236.svg",
+          "code": "236"
+        },
+        {
+          "src": "images/cottonish-super-plus/315.svg",
+          "code": "315"
+        },
+        {
+          "src": "images/cottonish-super-plus/316.svg",
+          "code": "316"
+        },
+        {
+          "src": "images/cottonish-super-plus/320.svg",
+          "code": "320"
+        },
+        {
+          "src": "images/cottonish-super-plus/330.svg",
+          "code": "330"
+        },
+        {
+          "src": "images/cottonish-super-plus/425.svg",
+          "code": "425"
+        },
+        {
+          "src": "images/cottonish-super-plus/460.svg",
+          "code": "460"
+        },
+        {
+          "src": "images/cottonish-super-plus/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/cottonish-super-plus/645.svg",
+          "code": "645"
+        },
+        {
+          "src": "images/cottonish-super-plus/720.svg",
+          "code": "720"
+        },
+        {
+          "src": "images/cottonish-super-plus/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/cottonish-super-plus/4000.svg",
+          "code": "4000"
+        },
+        {
+          "src": "images/cottonish-super-plus/6000.svg",
+          "code": "6000"
+        },
+        {
+          "src": "images/cottonish-super-plus/A104.svg",
+          "code": "A104"
+        },
+        {
+          "src": "images/cottonish-super-plus/A105.svg",
+          "code": "A105"
+        },
+        {
+          "src": "images/cottonish-super-plus/A108.svg",
+          "code": "A108"
+        },
+        {
+          "src": "images/cottonish-super-plus/A109.svg",
+          "code": "A109"
+        },
+        {
+          "src": "images/cottonish-super-plus/A121.svg",
+          "code": "A121"
+        },
+        {
+          "src": "images/cottonish-super-plus/A122.svg",
+          "code": "A122"
+        },
+        {
+          "src": "images/cottonish-super-plus/A123.svg",
+          "code": "A123"
+        },
+        {
+          "src": "images/cottonish-super-plus/B165.svg",
+          "code": "B165"
+        },
+        {
+          "src": "images/cottonish-super-plus/B316.svg",
+          "code": "B316"
+        },
+        {
+          "src": "images/cottonish-super-plus/B967.svg",
+          "code": "B967"
+        },
+        {
+          "src": "images/cottonish-super-plus/B3821.svg",
+          "code": "B3821"
+        },
+        {
+          "src": "images/cottonish-super-plus/B4022.svg",
+          "code": "B4022"
+        },
+        {
+          "src": "images/cottonish-super-plus/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/cottonish-super-plus/D211.svg",
+          "code": "D211"
+        },
+        {
+          "src": "images/cottonish-super-plus/M53.svg",
+          "code": "M53"
+        },
+        {
+          "src": "images/cottonish-super-plus/M-50.svg",
+          "code": "M-50"
+        },
+        {
+          "src": "images/cottonish-super-plus/M-51.svg",
+          "code": "M-51"
+        },
+        {
+          "src": "images/cottonish-super-plus/M-55.svg",
+          "code": "M-55"
+        },
+        {
+          "src": "images/cottonish-super-plus/M-57.svg",
+          "code": "M-57"
+        },
+        {
+          "src": "images/cottonish-super-plus/M-58.svg",
+          "code": "M-58"
+        },
+        {
+          "src": "images/cottonish-super-plus/OFFWHITE.svg",
+          "code": "OFFWHITE"
+        },
+        {
+          "src": "images/cottonish-super-plus/S006.svg",
+          "code": "S006"
+        },
+        {
+          "src": "images/cottonish-super-plus/S500.svg",
+          "code": "S500"
+        },
+        {
+          "src": "images/cottonish-super-plus/S502.svg",
+          "code": "S502"
+        },
+        {
+          "src": "images/cottonish-super-plus/S503.svg",
+          "code": "S503"
+        },
+        {
+          "src": "images/cottonish-super-plus/S504.svg",
+          "code": "S504"
+        },
+        {
+          "src": "images/cottonish-super-plus/S505.svg",
+          "code": "S505"
+        },
+        {
+          "src": "images/cottonish-super-plus/S507.svg",
+          "code": "S507"
+        },
+        {
+          "src": "images/cottonish-super-plus/S508.svg",
+          "code": "S508"
+        },
+        {
+          "src": "images/cottonish-super-plus/S511.svg",
+          "code": "S511"
+        },
+        {
+          "src": "images/cottonish-super-plus/S512.svg",
+          "code": "S512"
+        },
+        {
+          "src": "images/cottonish-super-plus/S513.svg",
+          "code": "S513"
+        },
+        {
+          "src": "images/cottonish-super-plus/S516.svg",
+          "code": "S516"
+        },
+        {
+          "src": "images/cottonish-super-plus/S518.svg",
+          "code": "S518"
+        },
+        {
+          "src": "images/cottonish-super-plus/S519.svg",
+          "code": "S519"
+        },
+        {
+          "src": "images/cottonish-super-plus/S522.svg",
+          "code": "S522"
+        },
+        {
+          "src": "images/cottonish-super-plus/S524.svg",
+          "code": "S524"
+        },
+        {
+          "src": "images/cottonish-super-plus/S525.svg",
+          "code": "S525"
+        },
+        {
+          "src": "images/cottonish-super-plus/S526.svg",
+          "code": "S526"
+        },
+        {
+          "src": "images/cottonish-super-plus/S527.svg",
+          "code": "S527"
+        },
+        {
+          "src": "images/cottonish-super-plus/S528.svg",
+          "code": "S528"
+        },
+        {
+          "src": "images/cottonish-super-plus/S529.svg",
+          "code": "S529"
+        },
+        {
+          "src": "images/cottonish-super-plus/S531.svg",
+          "code": "S531"
+        },
+        {
+          "src": "images/cottonish-super-plus/S532.svg",
+          "code": "S532"
+        },
+        {
+          "src": "images/cottonish-super-plus/S533.svg",
+          "code": "S533"
+        },
+        {
+          "src": "images/cottonish-super-plus/S534.svg",
+          "code": "S534"
+        },
+        {
+          "src": "images/cottonish-super-plus/S535.svg",
+          "code": "S535"
+        },
+        {
+          "src": "images/cottonish-super-plus/S537.svg",
+          "code": "S537"
+        },
+        {
+          "src": "images/cottonish-super-plus/S541.svg",
+          "code": "S541"
+        },
+        {
+          "src": "images/cottonish-super-plus/S542.svg",
+          "code": "S542"
+        },
+        {
+          "src": "images/cottonish-super-plus/S543.svg",
+          "code": "S543"
+        },
+        {
+          "src": "images/cottonish-super-plus/S544.svg",
+          "code": "S544"
+        },
+        {
+          "src": "images/cottonish-super-plus/S545.svg",
+          "code": "S545"
+        },
+        {
+          "src": "images/cottonish-super-plus/S775.svg",
+          "code": "S775"
+        },
+        {
+          "src": "images/cottonish-super-plus/S800.svg",
+          "code": "S800"
+        },
+        {
+          "src": "images/cottonish-super-plus/S5002.svg",
+          "code": "S5002"
+        }
       ],
       "en": {
         "name": "Bright Cottonish Super Plus",
@@ -317,7 +2235,123 @@
       "cat": "cottonish",
       "img": "images/cottonish-variegated.svg",
       "imgs": [
-        "images/cottonish-variegated.svg"
+        "images/cottonish-variegated.svg",
+        {
+          "src": "images/cottonish-plus/J546.svg",
+          "code": "J546"
+        },
+        {
+          "src": "images/cottonish-plus/J652.svg",
+          "code": "J652"
+        },
+        {
+          "src": "images/cottonish-plus/J1000.svg",
+          "code": "J1000"
+        },
+        {
+          "src": "images/cottonish-plus/J1001.svg",
+          "code": "J1001"
+        },
+        {
+          "src": "images/cottonish-plus/J1002.svg",
+          "code": "J1002"
+        },
+        {
+          "src": "images/cottonish-plus/J1003.svg",
+          "code": "J1003"
+        },
+        {
+          "src": "images/cottonish-plus/J1004.svg",
+          "code": "J1004"
+        },
+        {
+          "src": "images/cottonish-plus/J1005.svg",
+          "code": "J1005"
+        },
+        {
+          "src": "images/cottonish-plus/J1006.svg",
+          "code": "J1006"
+        },
+        {
+          "src": "images/cottonish-plus/J1007.svg",
+          "code": "J1007"
+        },
+        {
+          "src": "images/cottonish-plus/J1008.svg",
+          "code": "J1008"
+        },
+        {
+          "src": "images/cottonish-plus/J1009.svg",
+          "code": "J1009"
+        },
+        {
+          "src": "images/cottonish-plus/J1010.svg",
+          "code": "J1010"
+        },
+        {
+          "src": "images/cottonish-plus/J1011.svg",
+          "code": "J1011"
+        },
+        {
+          "src": "images/cottonish-plus/J1012.svg",
+          "code": "J1012"
+        },
+        {
+          "src": "images/cottonish-plus/J1895.svg",
+          "code": "J1895"
+        },
+        {
+          "src": "images/cottonish-plus/J1900.svg",
+          "code": "J1900"
+        },
+        {
+          "src": "images/cottonish-plus/J1988.svg",
+          "code": "J1988"
+        },
+        {
+          "src": "images/cottonish-plus/J1996.svg",
+          "code": "J1996"
+        },
+        {
+          "src": "images/cottonish-plus/J1997.svg",
+          "code": "J1997"
+        },
+        {
+          "src": "images/cottonish-plus/J2126.svg",
+          "code": "J2126"
+        },
+        {
+          "src": "images/cottonish-plus/J2167.svg",
+          "code": "J2167"
+        },
+        {
+          "src": "images/cottonish-plus/J2626.svg",
+          "code": "J2626"
+        },
+        {
+          "src": "images/cottonish-plus/J2627.svg",
+          "code": "J2627"
+        },
+        {
+          "src": "images/cottonish-plus/J3245.svg",
+          "code": "J3245"
+        },
+        {
+          "src": "images/cottonish-plus/J3346.svg",
+          "code": "J3346"
+        },
+        {
+          "src": "images/cottonish-plus/J4200.svg",
+          "code": "J4200"
+        },
+        {
+          "src": "images/cottonish-plus/J6317.svg",
+          "code": "J6317"
+        },
+        {
+          "src": "images/cottonish-plus/J6318.svg",
+          "code": "J6318"
+        }
       ],
       "en": {
         "name": "Bright Cottonish Plus Variegated",
@@ -381,7 +2415,283 @@
       "cat": "crochet",
       "img": "images/cotton-crochet.svg",
       "imgs": [
-        "images/cotton-crochet.svg"
+        "images/cotton-crochet.svg",
+        {
+          "src": "images/cotton-crochet/Color-Chart-1.svg",
+          "code": "Color Chart 1"
+        },
+        {
+          "src": "images/cotton-crochet/Color-Chart-2.svg",
+          "code": "Color Chart 2"
+        },
+        {
+          "src": "images/cotton-crochet/012.svg",
+          "code": "012"
+        },
+        {
+          "src": "images/cotton-crochet/013.svg",
+          "code": "013"
+        },
+        {
+          "src": "images/cotton-crochet/015.svg",
+          "code": "015"
+        },
+        {
+          "src": "images/cotton-crochet/017.svg",
+          "code": "017"
+        },
+        {
+          "src": "images/cotton-crochet/024.svg",
+          "code": "024"
+        },
+        {
+          "src": "images/cotton-crochet/025.svg",
+          "code": "025"
+        },
+        {
+          "src": "images/cotton-crochet/026.svg",
+          "code": "026"
+        },
+        {
+          "src": "images/cotton-crochet/028.svg",
+          "code": "028"
+        },
+        {
+          "src": "images/cotton-crochet/035.svg",
+          "code": "035"
+        },
+        {
+          "src": "images/cotton-crochet/037.svg",
+          "code": "037"
+        },
+        {
+          "src": "images/cotton-crochet/039.svg",
+          "code": "039"
+        },
+        {
+          "src": "images/cotton-crochet/104.svg",
+          "code": "104"
+        },
+        {
+          "src": "images/cotton-crochet/215.svg",
+          "code": "215"
+        },
+        {
+          "src": "images/cotton-crochet/230.svg",
+          "code": "230"
+        },
+        {
+          "src": "images/cotton-crochet/236.svg",
+          "code": "236"
+        },
+        {
+          "src": "images/cotton-crochet/315.svg",
+          "code": "315"
+        },
+        {
+          "src": "images/cotton-crochet/320.svg",
+          "code": "320"
+        },
+        {
+          "src": "images/cotton-crochet/330.svg",
+          "code": "330"
+        },
+        {
+          "src": "images/cotton-crochet/425.svg",
+          "code": "425"
+        },
+        {
+          "src": "images/cotton-crochet/460.svg",
+          "code": "460"
+        },
+        {
+          "src": "images/cotton-crochet/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/cotton-crochet/645.svg",
+          "code": "645"
+        },
+        {
+          "src": "images/cotton-crochet/720.svg",
+          "code": "720"
+        },
+        {
+          "src": "images/cotton-crochet/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/cotton-crochet/4000.svg",
+          "code": "4000"
+        },
+        {
+          "src": "images/cotton-crochet/6000.svg",
+          "code": "6000"
+        },
+        {
+          "src": "images/cotton-crochet/7000.svg",
+          "code": "7000"
+        },
+        {
+          "src": "images/cotton-crochet/A57.svg",
+          "code": "A57"
+        },
+        {
+          "src": "images/cotton-crochet/A104.svg",
+          "code": "A104"
+        },
+        {
+          "src": "images/cotton-crochet/A108.svg",
+          "code": "A108"
+        },
+        {
+          "src": "images/cotton-crochet/A109.svg",
+          "code": "A109"
+        },
+        {
+          "src": "images/cotton-crochet/A121.svg",
+          "code": "A121"
+        },
+        {
+          "src": "images/cotton-crochet/A122.svg",
+          "code": "A122"
+        },
+        {
+          "src": "images/cotton-crochet/A123.svg",
+          "code": "A123"
+        },
+        {
+          "src": "images/cotton-crochet/A236.svg",
+          "code": "A236"
+        },
+        {
+          "src": "images/cotton-crochet/B322.svg",
+          "code": "B322"
+        },
+        {
+          "src": "images/cotton-crochet/B746.svg",
+          "code": "B746"
+        },
+        {
+          "src": "images/cotton-crochet/B857.svg",
+          "code": "B857"
+        },
+        {
+          "src": "images/cotton-crochet/B3811.svg",
+          "code": "B3811"
+        },
+        {
+          "src": "images/cotton-crochet/B7200.svg",
+          "code": "B7200"
+        },
+        {
+          "src": "images/cotton-crochet/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/cotton-crochet/C4000.svg",
+          "code": "C4000"
+        },
+        {
+          "src": "images/cotton-crochet/M50.svg",
+          "code": "M50"
+        },
+        {
+          "src": "images/cotton-crochet/M55.svg",
+          "code": "M55"
+        },
+        {
+          "src": "images/cotton-crochet/M-58.svg",
+          "code": "M-58"
+        },
+        {
+          "src": "images/cotton-crochet/S005.svg",
+          "code": "S005"
+        },
+        {
+          "src": "images/cotton-crochet/S500.svg",
+          "code": "S500"
+        },
+        {
+          "src": "images/cotton-crochet/S501.svg",
+          "code": "S501"
+        },
+        {
+          "src": "images/cotton-crochet/S502.svg",
+          "code": "S502"
+        },
+        {
+          "src": "images/cotton-crochet/S503.svg",
+          "code": "S503"
+        },
+        {
+          "src": "images/cotton-crochet/S504.svg",
+          "code": "S504"
+        },
+        {
+          "src": "images/cotton-crochet/S505.svg",
+          "code": "S505"
+        },
+        {
+          "src": "images/cotton-crochet/S507.svg",
+          "code": "S507"
+        },
+        {
+          "src": "images/cotton-crochet/S508.svg",
+          "code": "S508"
+        },
+        {
+          "src": "images/cotton-crochet/S511.svg",
+          "code": "S511"
+        },
+        {
+          "src": "images/cotton-crochet/S512.svg",
+          "code": "S512"
+        },
+        {
+          "src": "images/cotton-crochet/S513.svg",
+          "code": "S513"
+        },
+        {
+          "src": "images/cotton-crochet/S514.svg",
+          "code": "S514"
+        },
+        {
+          "src": "images/cotton-crochet/S516.svg",
+          "code": "S516"
+        },
+        {
+          "src": "images/cotton-crochet/S517.svg",
+          "code": "S517"
+        },
+        {
+          "src": "images/cotton-crochet/S518.svg",
+          "code": "S518"
+        },
+        {
+          "src": "images/cotton-crochet/S522.svg",
+          "code": "S522"
+        },
+        {
+          "src": "images/cotton-crochet/S528.svg",
+          "code": "S528"
+        },
+        {
+          "src": "images/cotton-crochet/S529.svg",
+          "code": "S529"
+        },
+        {
+          "src": "images/cotton-crochet/S533.svg",
+          "code": "S533"
+        },
+        {
+          "src": "images/cotton-crochet/S775.svg",
+          "code": "S775"
+        },
+        {
+          "src": "images/cotton-crochet/WHITE.svg",
+          "code": "WHITE"
+        }
       ],
       "en": {
         "name": "Bright Cotton Crochet",
@@ -441,7 +2751,427 @@
       "cat": "crochet",
       "img": "images/embroidery-floss.svg",
       "imgs": [
-        "images/embroidery-floss.svg"
+        "images/embroidery-floss.svg",
+        {
+          "src": "images/embroidery-floss/0101.svg",
+          "code": "0101"
+        },
+        {
+          "src": "images/embroidery-floss/0103.svg",
+          "code": "0103"
+        },
+        {
+          "src": "images/embroidery-floss/0303.svg",
+          "code": "0303"
+        },
+        {
+          "src": "images/embroidery-floss/0305.svg",
+          "code": "0305"
+        },
+        {
+          "src": "images/embroidery-floss/0510.svg",
+          "code": "0510"
+        },
+        {
+          "src": "images/embroidery-floss/603.svg",
+          "code": "603"
+        },
+        {
+          "src": "images/embroidery-floss/604.svg",
+          "code": "604"
+        },
+        {
+          "src": "images/embroidery-floss/605.svg",
+          "code": "605"
+        },
+        {
+          "src": "images/embroidery-floss/0716.svg",
+          "code": "0716"
+        },
+        {
+          "src": "images/embroidery-floss/0808.svg",
+          "code": "0808"
+        },
+        {
+          "src": "images/embroidery-floss/0810.svg",
+          "code": "0810"
+        },
+        {
+          "src": "images/embroidery-floss/1106.svg",
+          "code": "1106"
+        },
+        {
+          "src": "images/embroidery-floss/1108.svg",
+          "code": "1108"
+        },
+        {
+          "src": "images/embroidery-floss/1110.svg",
+          "code": "1110"
+        },
+        {
+          "src": "images/embroidery-floss/1200.svg",
+          "code": "1200"
+        },
+        {
+          "src": "images/embroidery-floss/1201.svg",
+          "code": "1201"
+        },
+        {
+          "src": "images/embroidery-floss/2502.svg",
+          "code": "2502"
+        },
+        {
+          "src": "images/embroidery-floss/2602.svg",
+          "code": "2602"
+        },
+        {
+          "src": "images/embroidery-floss/2606.svg",
+          "code": "2606"
+        },
+        {
+          "src": "images/embroidery-floss/2608.svg",
+          "code": "2608"
+        },
+        {
+          "src": "images/embroidery-floss/2610.svg",
+          "code": "2610"
+        },
+        {
+          "src": "images/embroidery-floss/2704.svg",
+          "code": "2704"
+        },
+        {
+          "src": "images/embroidery-floss/2706.svg",
+          "code": "2706"
+        },
+        {
+          "src": "images/embroidery-floss/2714.svg",
+          "code": "2714"
+        },
+        {
+          "src": "images/embroidery-floss/3008.svg",
+          "code": "3008"
+        },
+        {
+          "src": "images/embroidery-floss/3350.svg",
+          "code": "3350"
+        },
+        {
+          "src": "images/embroidery-floss/3807.svg",
+          "code": "3807"
+        },
+        {
+          "src": "images/embroidery-floss/3908.svg",
+          "code": "3908"
+        },
+        {
+          "src": "images/embroidery-floss/3909.svg",
+          "code": "3909"
+        },
+        {
+          "src": "images/embroidery-floss/3910.svg",
+          "code": "3910"
+        },
+        {
+          "src": "images/embroidery-floss/3912.svg",
+          "code": "3912"
+        },
+        {
+          "src": "images/embroidery-floss/3914.svg",
+          "code": "3914"
+        },
+        {
+          "src": "images/embroidery-floss/4108.svg",
+          "code": "4108"
+        },
+        {
+          "src": "images/embroidery-floss/4109.svg",
+          "code": "4109"
+        },
+        {
+          "src": "images/embroidery-floss/4111.svg",
+          "code": "4111"
+        },
+        {
+          "src": "images/embroidery-floss/4112.svg",
+          "code": "4112"
+        },
+        {
+          "src": "images/embroidery-floss/4706.svg",
+          "code": "4706"
+        },
+        {
+          "src": "images/embroidery-floss/4707.svg",
+          "code": "4707"
+        },
+        {
+          "src": "images/embroidery-floss/5136.svg",
+          "code": "5136"
+        },
+        {
+          "src": "images/embroidery-floss/5711.svg",
+          "code": "5711"
+        },
+        {
+          "src": "images/embroidery-floss/5812.svg",
+          "code": "5812"
+        },
+        {
+          "src": "images/embroidery-floss/5912.svg",
+          "code": "5912"
+        },
+        {
+          "src": "images/embroidery-floss/6513.svg",
+          "code": "6513"
+        },
+        {
+          "src": "images/embroidery-floss/6516.svg",
+          "code": "6516"
+        },
+        {
+          "src": "images/embroidery-floss/7000.svg",
+          "code": "7000"
+        },
+        {
+          "src": "images/embroidery-floss/7001.svg",
+          "code": "7001"
+        },
+        {
+          "src": "images/embroidery-floss/7210.svg",
+          "code": "7210"
+        },
+        {
+          "src": "images/embroidery-floss/8802.svg",
+          "code": "8802"
+        },
+        {
+          "src": "images/embroidery-floss/B21.svg",
+          "code": "B21"
+        },
+        {
+          "src": "images/embroidery-floss/B152.svg",
+          "code": "B152"
+        },
+        {
+          "src": "images/embroidery-floss/B221.svg",
+          "code": "B221"
+        },
+        {
+          "src": "images/embroidery-floss/B307.svg",
+          "code": "B307"
+        },
+        {
+          "src": "images/embroidery-floss/B338.svg",
+          "code": "B338"
+        },
+        {
+          "src": "images/embroidery-floss/B349.svg",
+          "code": "B349"
+        },
+        {
+          "src": "images/embroidery-floss/B355.svg",
+          "code": "B355"
+        },
+        {
+          "src": "images/embroidery-floss/B356.svg",
+          "code": "B356"
+        },
+        {
+          "src": "images/embroidery-floss/B407.svg",
+          "code": "B407"
+        },
+        {
+          "src": "images/embroidery-floss/B445.svg",
+          "code": "B445"
+        },
+        {
+          "src": "images/embroidery-floss/B517.svg",
+          "code": "B517"
+        },
+        {
+          "src": "images/embroidery-floss/B597.svg",
+          "code": "B597"
+        },
+        {
+          "src": "images/embroidery-floss/B600.svg",
+          "code": "B600"
+        },
+        {
+          "src": "images/embroidery-floss/B601.svg",
+          "code": "B601"
+        },
+        {
+          "src": "images/embroidery-floss/B603.svg",
+          "code": "B603"
+        },
+        {
+          "src": "images/embroidery-floss/B608.svg",
+          "code": "B608"
+        },
+        {
+          "src": "images/embroidery-floss/B632.svg",
+          "code": "B632"
+        },
+        {
+          "src": "images/embroidery-floss/B680.svg",
+          "code": "B680"
+        },
+        {
+          "src": "images/embroidery-floss/B704.svg",
+          "code": "B704"
+        },
+        {
+          "src": "images/embroidery-floss/B732.svg",
+          "code": "B732"
+        },
+        {
+          "src": "images/embroidery-floss/B733.svg",
+          "code": "B733"
+        },
+        {
+          "src": "images/embroidery-floss/B760.svg",
+          "code": "B760"
+        },
+        {
+          "src": "images/embroidery-floss/B775.svg",
+          "code": "B775"
+        },
+        {
+          "src": "images/embroidery-floss/B783.svg",
+          "code": "B783"
+        },
+        {
+          "src": "images/embroidery-floss/B817.svg",
+          "code": "B817"
+        },
+        {
+          "src": "images/embroidery-floss/B818.svg",
+          "code": "B818"
+        },
+        {
+          "src": "images/embroidery-floss/B841.svg",
+          "code": "B841"
+        },
+        {
+          "src": "images/embroidery-floss/B893.svg",
+          "code": "B893"
+        },
+        {
+          "src": "images/embroidery-floss/B907.svg",
+          "code": "B907"
+        },
+        {
+          "src": "images/embroidery-floss/B915.svg",
+          "code": "B915"
+        },
+        {
+          "src": "images/embroidery-floss/B921.svg",
+          "code": "B921"
+        },
+        {
+          "src": "images/embroidery-floss/B930.svg",
+          "code": "B930"
+        },
+        {
+          "src": "images/embroidery-floss/B938.svg",
+          "code": "B938"
+        },
+        {
+          "src": "images/embroidery-floss/B947.svg",
+          "code": "B947"
+        },
+        {
+          "src": "images/embroidery-floss/B970.svg",
+          "code": "B970"
+        },
+        {
+          "src": "images/embroidery-floss/B973.svg",
+          "code": "B973"
+        },
+        {
+          "src": "images/embroidery-floss/B975.svg",
+          "code": "B975"
+        },
+        {
+          "src": "images/embroidery-floss/B2708.svg",
+          "code": "B2708"
+        },
+        {
+          "src": "images/embroidery-floss/B3053.svg",
+          "code": "B3053"
+        },
+        {
+          "src": "images/embroidery-floss/B3363.svg",
+          "code": "B3363"
+        },
+        {
+          "src": "images/embroidery-floss/B3371.svg",
+          "code": "B3371"
+        },
+        {
+          "src": "images/embroidery-floss/B3731.svg",
+          "code": "B3731"
+        },
+        {
+          "src": "images/embroidery-floss/B3766.svg",
+          "code": "B3766"
+        },
+        {
+          "src": "images/embroidery-floss/B3809.svg",
+          "code": "B3809"
+        },
+        {
+          "src": "images/embroidery-floss/B3821.svg",
+          "code": "B3821"
+        },
+        {
+          "src": "images/embroidery-floss/B3830.svg",
+          "code": "B3830"
+        },
+        {
+          "src": "images/embroidery-floss/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/embroidery-floss/D304.svg",
+          "code": "D304"
+        },
+        {
+          "src": "images/embroidery-floss/D613.svg",
+          "code": "D613"
+        },
+        {
+          "src": "images/embroidery-floss/D644.svg",
+          "code": "D644"
+        },
+        {
+          "src": "images/embroidery-floss/D739.svg",
+          "code": "D739"
+        },
+        {
+          "src": "images/embroidery-floss/D799.svg",
+          "code": "D799"
+        },
+        {
+          "src": "images/embroidery-floss/D939.svg",
+          "code": "D939"
+        },
+        {
+          "src": "images/embroidery-floss/D3371.svg",
+          "code": "D3371"
+        },
+        {
+          "src": "images/embroidery-floss/ECUR.svg",
+          "code": "ECUR"
+        },
+        {
+          "src": "images/embroidery-floss/OffWhite.svg",
+          "code": "OffWhite"
+        },
+        {
+          "src": "images/embroidery-floss/U3022.svg",
+          "code": "U3022"
+        }
       ],
       "en": {
         "name": "Bright Embroidery Floss",
@@ -501,7 +3231,99 @@
       "cat": "linen",
       "img": "images/burlap-linen.svg",
       "imgs": [
-        "images/burlap-linen.svg"
+        "images/burlap-linen.svg",
+        {
+          "src": "images/egyptian-linen/015.svg",
+          "code": "015"
+        },
+        {
+          "src": "images/egyptian-linen/017.svg",
+          "code": "017"
+        },
+        {
+          "src": "images/egyptian-linen/025.svg",
+          "code": "025"
+        },
+        {
+          "src": "images/egyptian-linen/026.svg",
+          "code": "026"
+        },
+        {
+          "src": "images/egyptian-linen/037.svg",
+          "code": "037"
+        },
+        {
+          "src": "images/egyptian-linen/039.svg",
+          "code": "039"
+        },
+        {
+          "src": "images/egyptian-linen/236.svg",
+          "code": "236"
+        },
+        {
+          "src": "images/egyptian-linen/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/egyptian-linen/3000.svg",
+          "code": "3000"
+        },
+        {
+          "src": "images/egyptian-linen/4000.svg",
+          "code": "4000"
+        },
+        {
+          "src": "images/egyptian-linen/6000.svg",
+          "code": "6000"
+        },
+        {
+          "src": "images/egyptian-linen/7000-1.svg",
+          "code": "7000-1"
+        },
+        {
+          "src": "images/egyptian-linen/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/egyptian-linen/M57.svg",
+          "code": "M57"
+        },
+        {
+          "src": "images/egyptian-linen/raw.svg",
+          "code": "raw"
+        },
+        {
+          "src": "images/egyptian-linen/S504.svg",
+          "code": "S504"
+        },
+        {
+          "src": "images/egyptian-linen/S522.svg",
+          "code": "S522"
+        },
+        {
+          "src": "images/egyptian-linen/S529.svg",
+          "code": "S529"
+        },
+        {
+          "src": "images/egyptian-linen/x024.svg",
+          "code": "x024"
+        },
+        {
+          "src": "images/egyptian-linen/X320.svg",
+          "code": "X320"
+        },
+        {
+          "src": "images/egyptian-linen/X3604.svg",
+          "code": "X3604"
+        },
+        {
+          "src": "images/egyptian-linen/XA108.svg",
+          "code": "XA108"
+        },
+        {
+          "src": "images/egyptian-linen/xs618.svg",
+          "code": "xs618"
+        }
       ],
       "en": {
         "name": "Bright Burlap (Eglin)",
@@ -545,11 +3367,422 @@
       }
     },
     {
+      "id": 15,
+      "cat": "linen",
+      "img": "images/egyptian-linen/J001.svg",
+      "imgs": [
+        {
+          "src": "images/egyptian-linen/J001.svg",
+          "code": "J001"
+        }
+      ],
+      "en": {
+        "name": "Bright Burlap (Eglin) – Variegated (Janjah)",
+        "key": "100% Egyptian linen, 100 g, variegated colors",
+        "specs": [
+          [
+            "Fiber",
+            "100% Egyptian linen"
+          ],
+          [
+            "Weight",
+            "100 g"
+          ],
+          [
+            "Options",
+            "Raw (undyed) or dyed"
+          ]
+        ]
+      },
+      "ar": {
+        "name": "خيوط الكتان «الخيش» – جنجاه",
+        "key": "كتان مصري 100%، شلة 100 جرام، ألوان جنجاه",
+        "specs": [
+          [
+            "الخامة",
+            "كتان مصري 100%"
+          ],
+          [
+            "الوزن",
+            "الشلة 100 جرام"
+          ],
+          [
+            "الصباغة",
+            "صبغات أوروبية عالية الجودة، ألوان زاهية ثابتة"
+          ],
+          [
+            "الخيارات",
+            "متوفر الخام ومتوفر منه الألوان"
+          ]
+        ]
+      }
+    },
+    {
       "id": 9,
       "cat": "linen",
       "img": "images/acrylic.svg",
       "imgs": [
-        "images/acrylic.svg"
+        "images/acrylic.svg",
+        {
+          "src": "images/acrylic/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/acrylic/W001.svg",
+          "code": "W001"
+        },
+        {
+          "src": "images/acrylic/W002.svg",
+          "code": "W002"
+        },
+        {
+          "src": "images/acrylic/W005.svg",
+          "code": "W005"
+        },
+        {
+          "src": "images/acrylic/W006.svg",
+          "code": "W006"
+        },
+        {
+          "src": "images/acrylic/W007.svg",
+          "code": "W007"
+        },
+        {
+          "src": "images/acrylic/W008.svg",
+          "code": "W008"
+        },
+        {
+          "src": "images/acrylic/W009.svg",
+          "code": "W009"
+        },
+        {
+          "src": "images/acrylic/W010.svg",
+          "code": "W010"
+        },
+        {
+          "src": "images/acrylic/W011.svg",
+          "code": "W011"
+        },
+        {
+          "src": "images/acrylic/W012.svg",
+          "code": "W012"
+        },
+        {
+          "src": "images/acrylic/W013.svg",
+          "code": "W013"
+        },
+        {
+          "src": "images/acrylic/W014.svg",
+          "code": "W014"
+        },
+        {
+          "src": "images/acrylic/W016.svg",
+          "code": "W016"
+        },
+        {
+          "src": "images/acrylic/W017.svg",
+          "code": "W017"
+        },
+        {
+          "src": "images/acrylic/W018.svg",
+          "code": "W018"
+        },
+        {
+          "src": "images/acrylic/W019.svg",
+          "code": "W019"
+        },
+        {
+          "src": "images/acrylic/W020.svg",
+          "code": "W020"
+        },
+        {
+          "src": "images/acrylic/W021.svg",
+          "code": "W021"
+        },
+        {
+          "src": "images/acrylic/W022.svg",
+          "code": "W022"
+        },
+        {
+          "src": "images/acrylic/W023.svg",
+          "code": "W023"
+        },
+        {
+          "src": "images/acrylic/W026.svg",
+          "code": "W026"
+        },
+        {
+          "src": "images/acrylic/W027.svg",
+          "code": "W027"
+        },
+        {
+          "src": "images/acrylic/W028.svg",
+          "code": "W028"
+        },
+        {
+          "src": "images/acrylic/W029.svg",
+          "code": "W029"
+        },
+        {
+          "src": "images/acrylic/W030.svg",
+          "code": "W030"
+        },
+        {
+          "src": "images/acrylic/W031.svg",
+          "code": "W031"
+        },
+        {
+          "src": "images/acrylic/W032.svg",
+          "code": "W032"
+        },
+        {
+          "src": "images/acrylic/W033.svg",
+          "code": "W033"
+        },
+        {
+          "src": "images/acrylic/W034.svg",
+          "code": "W034"
+        },
+        {
+          "src": "images/acrylic/W035.svg",
+          "code": "W035"
+        },
+        {
+          "src": "images/acrylic/W036.svg",
+          "code": "W036"
+        },
+        {
+          "src": "images/acrylic/W037.svg",
+          "code": "W037"
+        },
+        {
+          "src": "images/acrylic/W038.svg",
+          "code": "W038"
+        },
+        {
+          "src": "images/acrylic/W039.svg",
+          "code": "W039"
+        },
+        {
+          "src": "images/acrylic/W042.svg",
+          "code": "W042"
+        },
+        {
+          "src": "images/acrylic/W043.svg",
+          "code": "W043"
+        },
+        {
+          "src": "images/acrylic/W045.svg",
+          "code": "W045"
+        },
+        {
+          "src": "images/acrylic/W051.svg",
+          "code": "W051"
+        },
+        {
+          "src": "images/acrylic/W052.svg",
+          "code": "W052"
+        },
+        {
+          "src": "images/acrylic/W053.svg",
+          "code": "W053"
+        },
+        {
+          "src": "images/acrylic/W054.svg",
+          "code": "W054"
+        },
+        {
+          "src": "images/acrylic/W055.svg",
+          "code": "W055"
+        },
+        {
+          "src": "images/acrylic/W056.svg",
+          "code": "W056"
+        },
+        {
+          "src": "images/acrylic/W057.svg",
+          "code": "W057"
+        },
+        {
+          "src": "images/acrylic/W058.svg",
+          "code": "W058"
+        },
+        {
+          "src": "images/acrylic/W059.svg",
+          "code": "W059"
+        },
+        {
+          "src": "images/acrylic/W060.svg",
+          "code": "W060"
+        },
+        {
+          "src": "images/acrylic/W061.svg",
+          "code": "W061"
+        },
+        {
+          "src": "images/acrylic/W062.svg",
+          "code": "W062"
+        },
+        {
+          "src": "images/acrylic/W063.svg",
+          "code": "W063"
+        },
+        {
+          "src": "images/acrylic/W064.svg",
+          "code": "W064"
+        },
+        {
+          "src": "images/acrylic/W065.svg",
+          "code": "W065"
+        },
+        {
+          "src": "images/acrylic/W066.svg",
+          "code": "W066"
+        },
+        {
+          "src": "images/acrylic/W067.svg",
+          "code": "W067"
+        },
+        {
+          "src": "images/acrylic/W068.svg",
+          "code": "W068"
+        },
+        {
+          "src": "images/acrylic/W069.svg",
+          "code": "W069"
+        },
+        {
+          "src": "images/acrylic/W070.svg",
+          "code": "W070"
+        },
+        {
+          "src": "images/acrylic/W071.svg",
+          "code": "W071"
+        },
+        {
+          "src": "images/acrylic/W072.svg",
+          "code": "W072"
+        },
+        {
+          "src": "images/acrylic/W073.svg",
+          "code": "W073"
+        },
+        {
+          "src": "images/acrylic/W074.svg",
+          "code": "W074"
+        },
+        {
+          "src": "images/acrylic/W075.svg",
+          "code": "W075"
+        },
+        {
+          "src": "images/acrylic/W077.svg",
+          "code": "W077"
+        },
+        {
+          "src": "images/acrylic/W078.svg",
+          "code": "W078"
+        },
+        {
+          "src": "images/acrylic/W080.svg",
+          "code": "W080"
+        },
+        {
+          "src": "images/acrylic/W081.svg",
+          "code": "W081"
+        },
+        {
+          "src": "images/acrylic/W083.svg",
+          "code": "W083"
+        },
+        {
+          "src": "images/acrylic/W085.svg",
+          "code": "W085"
+        },
+        {
+          "src": "images/acrylic/W086.svg",
+          "code": "W086"
+        },
+        {
+          "src": "images/acrylic/W087.svg",
+          "code": "W087"
+        },
+        {
+          "src": "images/acrylic/W089.svg",
+          "code": "W089"
+        },
+        {
+          "src": "images/acrylic/W090.svg",
+          "code": "W090"
+        },
+        {
+          "src": "images/acrylic/W091.svg",
+          "code": "W091"
+        },
+        {
+          "src": "images/acrylic/W092.svg",
+          "code": "W092"
+        },
+        {
+          "src": "images/acrylic/W093.svg",
+          "code": "W093"
+        },
+        {
+          "src": "images/acrylic/W094.svg",
+          "code": "W094"
+        },
+        {
+          "src": "images/acrylic/W096.svg",
+          "code": "W096"
+        },
+        {
+          "src": "images/acrylic/W097.svg",
+          "code": "W097"
+        },
+        {
+          "src": "images/acrylic/W099.svg",
+          "code": "W099"
+        },
+        {
+          "src": "images/acrylic/W0100.svg",
+          "code": "W0100"
+        },
+        {
+          "src": "images/acrylic/W0101.svg",
+          "code": "W0101"
+        },
+        {
+          "src": "images/acrylic/W0102.svg",
+          "code": "W0102"
+        },
+        {
+          "src": "images/acrylic/W0103.svg",
+          "code": "W0103"
+        },
+        {
+          "src": "images/acrylic/W0104.svg",
+          "code": "W0104"
+        },
+        {
+          "src": "images/acrylic/W0105.svg",
+          "code": "W0105"
+        },
+        {
+          "src": "images/acrylic/W0107.svg",
+          "code": "W0107"
+        },
+        {
+          "src": "images/acrylic/W0108.svg",
+          "code": "W0108"
+        },
+        {
+          "src": "images/acrylic/W0109.svg",
+          "code": "W0109"
+        },
+        {
+          "src": "images/acrylic/W0110.svg",
+          "code": "W0110"
+        }
       ],
       "en": {
         "name": "Bright Acrylic Yarn – Fluffy",
@@ -597,7 +3830,111 @@
       "cat": "macrame",
       "img": "images/macrame-cotton.svg",
       "imgs": [
-        "images/macrame-cotton.svg"
+        "images/macrame-cotton.svg",
+        {
+          "src": "images/macrame/macrame-2IMG_3593.svg",
+          "code": "macrame-2IMG_3593"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3594.svg",
+          "code": "macrame-2IMG_3594"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3595.svg",
+          "code": "macrame-2IMG_3595"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3596.svg",
+          "code": "macrame-2IMG_3596"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3597.svg",
+          "code": "macrame-2IMG_3597"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3598.svg",
+          "code": "macrame-2IMG_3598"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3599.svg",
+          "code": "macrame-2IMG_3599"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3600.svg",
+          "code": "macrame-2IMG_3600"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3602.svg",
+          "code": "macrame-2IMG_3602"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3603.svg",
+          "code": "macrame-2IMG_3603"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3604.svg",
+          "code": "macrame-2IMG_3604"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3605.svg",
+          "code": "macrame-2IMG_3605"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3606.svg",
+          "code": "macrame-2IMG_3606"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3607.svg",
+          "code": "macrame-2IMG_3607"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3608.svg",
+          "code": "macrame-2IMG_3608"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3609.svg",
+          "code": "macrame-2IMG_3609"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3610.svg",
+          "code": "macrame-2IMG_3610"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3611.svg",
+          "code": "macrame-2IMG_3611"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3612.svg",
+          "code": "macrame-2IMG_3612"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3613.svg",
+          "code": "macrame-2IMG_3613"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3614.svg",
+          "code": "macrame-2IMG_3614"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3615.svg",
+          "code": "macrame-2IMG_3615"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3616.svg",
+          "code": "macrame-2IMG_3616"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3617.svg",
+          "code": "macrame-2IMG_3617"
+        },
+        {
+          "src": "images/macrame/macrame-2IMG_3618.svg",
+          "code": "macrame-2IMG_3618"
+        },
+        {
+          "src": "images/macrame/macrame-2S529.svg",
+          "code": "macrame-2S529"
+        }
       ],
       "en": {
         "name": "Bright Macramé Cord",
@@ -649,7 +3986,151 @@
       "cat": "macrame",
       "img": "images/macrame-polyester.svg",
       "imgs": [
-        "images/macrame-polyester.svg"
+        "images/macrame-polyester.svg",
+        {
+          "src": "images/polyester-macrame/_0001_نحاسي-غامق.svg",
+          "code": "_0001_نحاسي غامق"
+        },
+        {
+          "src": "images/polyester-macrame/_0002_بني-وسط.svg",
+          "code": "_0002_بني وسط"
+        },
+        {
+          "src": "images/polyester-macrame/_0003_مينت-فاتح.svg",
+          "code": "_0003_مينت فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0004_كافيه-غامق.svg",
+          "code": "_0004_كافيه غامق"
+        },
+        {
+          "src": "images/polyester-macrame/_0005_فضي-فاتح.svg",
+          "code": "_0005_فضي فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0006_سماوي-فاتح.svg",
+          "code": "_0006_سماوي فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0007_زيتي-فاتح.svg",
+          "code": "_0007_زيتي فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0008_روز-فاتح.svg",
+          "code": "_0008_روز فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0009_رمادي-غامق.svg",
+          "code": "_0009_رمادي غامق"
+        },
+        {
+          "src": "images/polyester-macrame/_0010_ذهبي-غامق.svg",
+          "code": "_0010_ذهبي غامق"
+        },
+        {
+          "src": "images/polyester-macrame/_0011_تركواز-فاتح.svg",
+          "code": "_0011_تركواز فاتح"
+        },
+        {
+          "src": "images/polyester-macrame/_0012_تركواز-غامق.svg",
+          "code": "_0012_تركواز غامق"
+        },
+        {
+          "src": "images/polyester-macrame/_0013_ابيض.svg",
+          "code": "_0013_ابيض"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3775.svg",
+          "code": "IMG_3775"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3776.svg",
+          "code": "IMG_3776"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3777.svg",
+          "code": "IMG_3777"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3778.svg",
+          "code": "IMG_3778"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3779.svg",
+          "code": "IMG_3779"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3780.svg",
+          "code": "IMG_3780"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3781.svg",
+          "code": "IMG_3781"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3782.svg",
+          "code": "IMG_3782"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3783.svg",
+          "code": "IMG_3783"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3784.svg",
+          "code": "IMG_3784"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3785.svg",
+          "code": "IMG_3785"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3786.svg",
+          "code": "IMG_3786"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3787.svg",
+          "code": "IMG_3787"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3788.svg",
+          "code": "IMG_3788"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3789.svg",
+          "code": "IMG_3789"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3790.svg",
+          "code": "IMG_3790"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3791.svg",
+          "code": "IMG_3791"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3792.svg",
+          "code": "IMG_3792"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3793.svg",
+          "code": "IMG_3793"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3794.svg",
+          "code": "IMG_3794"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3795.svg",
+          "code": "IMG_3795"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3796.svg",
+          "code": "IMG_3796"
+        },
+        {
+          "src": "images/polyester-macrame/IMG_3797.svg",
+          "code": "IMG_3797"
+        }
       ],
       "en": {
         "name": "Bright Polyester Macramé",
@@ -692,7 +4173,491 @@
         "images/sewing-cone.svg",
         "images/sewing-cone-2.svg",
         "images/sewing-box.svg",
-        "images/sewing-small-box.svg"
+        "images/sewing-small-box.svg",
+        {
+          "src": "images/sewing-thread/004.svg",
+          "code": "004"
+        },
+        {
+          "src": "images/sewing-thread/4.svg",
+          "code": "4"
+        },
+        {
+          "src": "images/sewing-thread/037.svg",
+          "code": "037"
+        },
+        {
+          "src": "images/sewing-thread/45.svg",
+          "code": "45"
+        },
+        {
+          "src": "images/sewing-thread/046.svg",
+          "code": "046"
+        },
+        {
+          "src": "images/sewing-thread/71.svg",
+          "code": "71"
+        },
+        {
+          "src": "images/sewing-thread/126.svg",
+          "code": "126"
+        },
+        {
+          "src": "images/sewing-thread/136.svg",
+          "code": "136"
+        },
+        {
+          "src": "images/sewing-thread/185.svg",
+          "code": "185"
+        },
+        {
+          "src": "images/sewing-thread/186.svg",
+          "code": "186"
+        },
+        {
+          "src": "images/sewing-thread/275.svg",
+          "code": "275"
+        },
+        {
+          "src": "images/sewing-thread/300.svg",
+          "code": "300"
+        },
+        {
+          "src": "images/sewing-thread/309.svg",
+          "code": "309"
+        },
+        {
+          "src": "images/sewing-thread/322.svg",
+          "code": "322"
+        },
+        {
+          "src": "images/sewing-thread/352.svg",
+          "code": "352"
+        },
+        {
+          "src": "images/sewing-thread/354.svg",
+          "code": "354"
+        },
+        {
+          "src": "images/sewing-thread/381.svg",
+          "code": "381"
+        },
+        {
+          "src": "images/sewing-thread/386.svg",
+          "code": "386"
+        },
+        {
+          "src": "images/sewing-thread/395.svg",
+          "code": "395"
+        },
+        {
+          "src": "images/sewing-thread/410.svg",
+          "code": "410"
+        },
+        {
+          "src": "images/sewing-thread/412.svg",
+          "code": "412"
+        },
+        {
+          "src": "images/sewing-thread/418.svg",
+          "code": "418"
+        },
+        {
+          "src": "images/sewing-thread/420.svg",
+          "code": "420"
+        },
+        {
+          "src": "images/sewing-thread/426.svg",
+          "code": "426"
+        },
+        {
+          "src": "images/sewing-thread/428.svg",
+          "code": "428"
+        },
+        {
+          "src": "images/sewing-thread/433.svg",
+          "code": "433"
+        },
+        {
+          "src": "images/sewing-thread/439.svg",
+          "code": "439"
+        },
+        {
+          "src": "images/sewing-thread/449.svg",
+          "code": "449"
+        },
+        {
+          "src": "images/sewing-thread/451.svg",
+          "code": "451"
+        },
+        {
+          "src": "images/sewing-thread/453.svg",
+          "code": "453"
+        },
+        {
+          "src": "images/sewing-thread/454.svg",
+          "code": "454"
+        },
+        {
+          "src": "images/sewing-thread/459.svg",
+          "code": "459"
+        },
+        {
+          "src": "images/sewing-thread/463.svg",
+          "code": "463"
+        },
+        {
+          "src": "images/sewing-thread/470.svg",
+          "code": "470"
+        },
+        {
+          "src": "images/sewing-thread/471.svg",
+          "code": "471"
+        },
+        {
+          "src": "images/sewing-thread/481.svg",
+          "code": "481"
+        },
+        {
+          "src": "images/sewing-thread/485.svg",
+          "code": "485"
+        },
+        {
+          "src": "images/sewing-thread/487.svg",
+          "code": "487"
+        },
+        {
+          "src": "images/sewing-thread/490.svg",
+          "code": "490"
+        },
+        {
+          "src": "images/sewing-thread/515.svg",
+          "code": "515"
+        },
+        {
+          "src": "images/sewing-thread/531.svg",
+          "code": "531"
+        },
+        {
+          "src": "images/sewing-thread/534.svg",
+          "code": "534"
+        },
+        {
+          "src": "images/sewing-thread/536.svg",
+          "code": "536"
+        },
+        {
+          "src": "images/sewing-thread/544.svg",
+          "code": "544"
+        },
+        {
+          "src": "images/sewing-thread/548.svg",
+          "code": "548"
+        },
+        {
+          "src": "images/sewing-thread/551.svg",
+          "code": "551"
+        },
+        {
+          "src": "images/sewing-thread/574.svg",
+          "code": "574"
+        },
+        {
+          "src": "images/sewing-thread/575.svg",
+          "code": "575"
+        },
+        {
+          "src": "images/sewing-thread/578.svg",
+          "code": "578"
+        },
+        {
+          "src": "images/sewing-thread/590.svg",
+          "code": "590"
+        },
+        {
+          "src": "images/sewing-thread/591.svg",
+          "code": "591"
+        },
+        {
+          "src": "images/sewing-thread/601.svg",
+          "code": "601"
+        },
+        {
+          "src": "images/sewing-thread/605.svg",
+          "code": "605"
+        },
+        {
+          "src": "images/sewing-thread/619.svg",
+          "code": "619"
+        },
+        {
+          "src": "images/sewing-thread/653.svg",
+          "code": "653"
+        },
+        {
+          "src": "images/sewing-thread/666.svg",
+          "code": "666"
+        },
+        {
+          "src": "images/sewing-thread/674.svg",
+          "code": "674"
+        },
+        {
+          "src": "images/sewing-thread/675.svg",
+          "code": "675"
+        },
+        {
+          "src": "images/sewing-thread/683.svg",
+          "code": "683"
+        },
+        {
+          "src": "images/sewing-thread/694.svg",
+          "code": "694"
+        },
+        {
+          "src": "images/sewing-thread/704.svg",
+          "code": "704"
+        },
+        {
+          "src": "images/sewing-thread/706.svg",
+          "code": "706"
+        },
+        {
+          "src": "images/sewing-thread/712.svg",
+          "code": "712"
+        },
+        {
+          "src": "images/sewing-thread/725.svg",
+          "code": "725"
+        },
+        {
+          "src": "images/sewing-thread/753.svg",
+          "code": "753"
+        },
+        {
+          "src": "images/sewing-thread/764.svg",
+          "code": "764"
+        },
+        {
+          "src": "images/sewing-thread/775.svg",
+          "code": "775"
+        },
+        {
+          "src": "images/sewing-thread/777.svg",
+          "code": "777"
+        },
+        {
+          "src": "images/sewing-thread/780.svg",
+          "code": "780"
+        },
+        {
+          "src": "images/sewing-thread/787.svg",
+          "code": "787"
+        },
+        {
+          "src": "images/sewing-thread/796.svg",
+          "code": "796"
+        },
+        {
+          "src": "images/sewing-thread/812.svg",
+          "code": "812"
+        },
+        {
+          "src": "images/sewing-thread/821.svg",
+          "code": "821"
+        },
+        {
+          "src": "images/sewing-thread/844.svg",
+          "code": "844"
+        },
+        {
+          "src": "images/sewing-thread/848.svg",
+          "code": "848"
+        },
+        {
+          "src": "images/sewing-thread/850.svg",
+          "code": "850"
+        },
+        {
+          "src": "images/sewing-thread/859.svg",
+          "code": "859"
+        },
+        {
+          "src": "images/sewing-thread/862.svg",
+          "code": "862"
+        },
+        {
+          "src": "images/sewing-thread/886.svg",
+          "code": "886"
+        },
+        {
+          "src": "images/sewing-thread/922.svg",
+          "code": "922"
+        },
+        {
+          "src": "images/sewing-thread/923.svg",
+          "code": "923"
+        },
+        {
+          "src": "images/sewing-thread/929.svg",
+          "code": "929"
+        },
+        {
+          "src": "images/sewing-thread/932.svg",
+          "code": "932"
+        },
+        {
+          "src": "images/sewing-thread/934.svg",
+          "code": "934"
+        },
+        {
+          "src": "images/sewing-thread/960.svg",
+          "code": "960"
+        },
+        {
+          "src": "images/sewing-thread/975.svg",
+          "code": "975"
+        },
+        {
+          "src": "images/sewing-thread/1016.svg",
+          "code": "1016"
+        },
+        {
+          "src": "images/sewing-thread/1021.svg",
+          "code": "1021"
+        },
+        {
+          "src": "images/sewing-thread/1049.svg",
+          "code": "1049"
+        },
+        {
+          "src": "images/sewing-thread/1080.svg",
+          "code": "1080"
+        },
+        {
+          "src": "images/sewing-thread/1093.svg",
+          "code": "1093"
+        },
+        {
+          "src": "images/sewing-thread/1095.svg",
+          "code": "1095"
+        },
+        {
+          "src": "images/sewing-thread/1101.svg",
+          "code": "1101"
+        },
+        {
+          "src": "images/sewing-thread/1103.svg",
+          "code": "1103"
+        },
+        {
+          "src": "images/sewing-thread/1108.svg",
+          "code": "1108"
+        },
+        {
+          "src": "images/sewing-thread/1113.svg",
+          "code": "1113"
+        },
+        {
+          "src": "images/sewing-thread/1141.svg",
+          "code": "1141"
+        },
+        {
+          "src": "images/sewing-thread/1142.svg",
+          "code": "1142"
+        },
+        {
+          "src": "images/sewing-thread/1147.svg",
+          "code": "1147"
+        },
+        {
+          "src": "images/sewing-thread/1149.svg",
+          "code": "1149"
+        },
+        {
+          "src": "images/sewing-thread/1150.svg",
+          "code": "1150"
+        },
+        {
+          "src": "images/sewing-thread/1178.svg",
+          "code": "1178"
+        },
+        {
+          "src": "images/sewing-thread/1706.svg",
+          "code": "1706"
+        },
+        {
+          "src": "images/sewing-thread/1988.svg",
+          "code": "1988"
+        },
+        {
+          "src": "images/sewing-thread/2017.svg",
+          "code": "2017"
+        },
+        {
+          "src": "images/sewing-thread/2023.svg",
+          "code": "2023"
+        },
+        {
+          "src": "images/sewing-thread/2054.svg",
+          "code": "2054"
+        },
+        {
+          "src": "images/sewing-thread/2058.svg",
+          "code": "2058"
+        },
+        {
+          "src": "images/sewing-thread/2075.svg",
+          "code": "2075"
+        },
+        {
+          "src": "images/sewing-thread/2156.svg",
+          "code": "2156"
+        },
+        {
+          "src": "images/sewing-thread/2187.svg",
+          "code": "2187"
+        },
+        {
+          "src": "images/sewing-thread/2380.svg",
+          "code": "2380"
+        },
+        {
+          "src": "images/sewing-thread/2421.svg",
+          "code": "2421"
+        },
+        {
+          "src": "images/sewing-thread/2678.svg",
+          "code": "2678"
+        },
+        {
+          "src": "images/sewing-thread/2743.svg",
+          "code": "2743"
+        },
+        {
+          "src": "images/sewing-thread/2880.svg",
+          "code": "2880"
+        },
+        {
+          "src": "images/sewing-thread/3066.svg",
+          "code": "3066"
+        },
+        {
+          "src": "images/sewing-thread/7017.svg",
+          "code": "7017"
+        },
+        {
+          "src": "images/sewing-thread/8515.svg",
+          "code": "8515"
+        },
+        {
+          "src": "images/sewing-thread/BLACK.svg",
+          "code": "BLACK"
+        },
+        {
+          "src": "images/sewing-thread/ekru.svg",
+          "code": "ekru"
+        }
       ],
       "en": {
         "name": "Bright Sewing Thread",

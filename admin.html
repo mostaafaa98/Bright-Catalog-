@@ -236,7 +236,7 @@ function renderGallery(){
   if(!editorImgs.length){box.innerHTML='<div class="gal-empty">لا توجد صور بعد — اختر صورًا من تحت لإضافتها.</div>';return;}
   box.innerHTML='<div class="gal">'+editorImgs.map(function(entry,i){
     var code=imgEntryCode(entry);
-    return '<div class="gal-item"><img src="'+imgSrc(entry)+'" alt="">'
+    return '<div class="gal-item"><img src="'+imgSrc(entry)+'" alt="" loading="lazy" decoding="async">'
       +(code?'<span class="code-cap">'+escHtml(code)+'</span>':'')
       +(i===0?'<span class="cover-badge">صورة الغلاف</span>':'')
       +'<div class="gal-btns">'
