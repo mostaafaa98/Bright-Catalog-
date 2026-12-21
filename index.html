@@ -163,9 +163,11 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(38px + max(env(safe-
 .gal-prev{inset-inline-start:12px}.gal-next{inset-inline-end:12px}
 .gal-count{position:absolute;bottom:12px;inset-inline-end:12px;z-index:2;background:rgba(24,19,14,.72);color:#fff;font-size:13px;padding:3px 12px;border-radius:999px;direction:ltr}
 .thumbs{display:flex;gap:10px;padding:14px;background:var(--paper);overflow-x:auto}
-.thumbs button{border:2px solid transparent;border-radius:6px;overflow:hidden;padding:0;width:74px;height:58px;background:none}
+.thumbs button{border:2px solid transparent;border-radius:6px;overflow:hidden;padding:0;width:74px;background:none;flex:none}
+.thumbs .tcode{display:block;font-size:12px;font-weight:700;color:var(--ink);padding:3px 2px;direction:ltr;unicode-bidi:embed;word-break:break-all}
+.gal-code{position:absolute;bottom:12px;inset-inline-start:12px;z-index:2;background:rgba(24,19,14,.78);color:#fff;font-size:15px;font-weight:700;letter-spacing:.04em;padding:4px 14px;border-radius:999px;direction:ltr;unicode-bidi:embed}
 .thumbs button.active{border-color:var(--gold)}
-.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs img{width:100%;height:58px;object-fit:cover;display:block}
 .modal-body{padding:44px 40px 40px}
 @media(max-width:760px){.modal-body{padding:30px 24px 34px}}
 .modal-body .cat{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
@@ -357,11 +359,17 @@ var query = "";
 
 function catName(id){ for(var i=0;i<CATS.length;i++){ if(CATS[i].id===id) return CATS[i][lang]; } return ""; }
 function waLink(msg){ return WA + "?text=" + encodeURIComponent(msg); }
+function imgEntrySrc(e){ return typeof e === "string" ? e : (e && e.src) || ""; }
+function imgEntryCode(e){ return (e && typeof e === "object" && e.code) ? String(e.code) : ""; }
 function prodImgs(p){
-  if(p.imgs && p.imgs.length) return p.imgs;
-  if(p.gallery && p.gallery.length) return p.gallery;
-  return p.img ? [p.img] : [];
+  var list = (p.imgs && p.imgs.length) ? p.imgs
+    : ((p.gallery && p.gallery.length) ? p.gallery : (p.img ? [p.img] : []));
+  return list.map(function(e){
+    var code = imgEntryCode(e);
+    return code ? {src: imgEntrySrc(e), code: code} : {src: imgEntrySrc(e)};
+  }).filter(function(e){ return e.src; });
 }
+function escHtml(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
 function renderStatic(){
   var s = STR[lang];
@@ -417,7 +425,7 @@ function renderGrid(){
   grid.innerHTML = list.map(function(p){
     var d = p[lang];
     return '<button type="button" class="card" data-id="'+p.id+'">'
-      + '<span class="ph"><img src="'+prodImgs(p)[0]+'" alt="'+d.name+'" loading="lazy"></span>'
+      + '<span class="ph"><img src="'+prodImgs(p)[0].src+'" alt="'+d.name+'" loading="lazy"></span>'
       + '<span class="cat">'+catName(p.cat)+'</span>'
       + '<h3>'+d.name+'</h3>'
       + '<span class="key">'+d.key+'</span>'
@@ -438,9 +446,11 @@ function openModal(id){
   var rows = d.specs.map(function(r){ return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td></tr>"; }).join("");
   var thumbs = gallery.length > 1
     ? '<div class="thumbs">'+gallery.map(function(g,i){
-        return '<button type="button" data-idx="'+i+'" class="'+(i===0?"active":"")+'"><img src="'+g+'" alt="" loading="lazy"></button>';
+        return '<button type="button" data-idx="'+i+'" class="'+(i===0?"active":"")+'"><img src="'+g.src+'" alt="'+escHtml(g.code||"")+'" loading="lazy">'
+          + (g.code ? '<span class="tcode">'+escHtml(g.code)+'</span>' : '') + '</button>';
       }).join("")+'</div>'
     : "";
+  var codeCap = '<span class="gal-code" id="galCode"'+(gallery[0].code?'':' style="display:none"')+'>'+escHtml(gallery[0].code||"")+'</span>';
   var galNav = gallery.length > 1
     ? '<button type="button" class="gal-nav gal-prev" id="galPrev" aria-label="Previous image">‹</button>'
       + '<button type="button" class="gal-nav gal-next" id="galNext" aria-label="Next image">›</button>'
@@ -449,7 +459,7 @@ function openModal(id){
   document.getElementById("modalBox").innerHTML =
     '<button type="button" class="modal-close" id="modalClose" aria-label="Close">✕</button>'
     + '<div class="modal-grid">'
-    +   '<div class="modal-photo"><img class="main" id="modalMain" src="'+gallery[0]+'" alt="'+d.name+'">'+galNav+thumbs+'</div>'
+    +   '<div class="modal-photo"><img class="main" id="modalMain" src="'+gallery[0].src+'" alt="'+d.name+'">'+codeCap+galNav+thumbs+'</div>'
     +   '<div class="modal-body">'
     +     '<p class="cat">'+catName(p.cat)+'</p>'
     +     '<h3>'+d.name+'</h3>'
@@ -466,7 +476,9 @@ function openModal(id){
   var th = document.querySelectorAll(".thumbs button");
   function showImg(n){
     gi = (n + gallery.length) % gallery.length;
-    document.getElementById("modalMain").src = gallery[gi];
+    document.getElementById("modalMain").src = gallery[gi].src;
+    var gc = document.getElementById("galCode");
+    if(gc){ gc.textContent = gallery[gi].code || ""; gc.style.display = gallery[gi].code ? "" : "none"; }
     th.forEach(function(x,i){ x.classList.toggle("active", i===gi); });
     var c = document.getElementById("galCount");
     if(c) c.textContent = (gi+1) + " / " + gallery.length;
