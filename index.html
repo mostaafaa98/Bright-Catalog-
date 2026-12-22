@@ -164,8 +164,11 @@ html[lang="ar"] .card .cat{letter-spacing:0;font-size:12px}
 .about .facts div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .about .facts span{color:var(--mut)}
 .about .facts b{font-weight:500;text-align:end}
-.about figure{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
-.about figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.02}
+.about-media{min-width:0}
+.about-carousel{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1/1.02;background:#fff}
+.about-carousel img.ac{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+.about-carousel img.ac.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.about-carousel img.ac{transition:none}}
 
 /* contact */
 .contact{text-align:center}
@@ -293,11 +296,18 @@ html[lang="ar"] .modal-body .cat{letter-spacing:0;font-size:12px}
         <div class="facts">
           <div><span data-i18n="aboutF1k">Base</span><b data-i18n="aboutF1v">6th of October City, Giza, Egypt</b></div>
           <div><span data-i18n="aboutF2k">Standards</span><b data-i18n="aboutF2v">ISO certified</b></div>
-          <div><span data-i18n="aboutF3k">Ranges</span><b data-i18n="aboutF3v">11 lines, from pearl cotton to macram&#233; and sewing thread</b></div>
-          <div><span data-i18n="aboutF4k">Shades</span><b data-i18n="aboutF4v">60+ colours in the Cottonish palette</b></div>
         </div>
       </div>
-      <figure><img src="images/cottonish-super-plus/012.svg" alt="Bright Cottonish Super Plus crochet yarn balls" loading="lazy" width="900" height="900"></figure>
+      <div class="about-media">
+        <div class="about-carousel" id="aboutCarousel" aria-label="Bright yarns">
+          <img class="ac on" src="images/pearl-cotton/007.svg" alt="Bright Pearl Cotton yarn ball" width="900" height="900">
+          <img class="ac" src="images/fine-pearl-cotton/009.svg" alt="Bright Fine Pearl Cotton yarn ball" loading="lazy" width="900" height="900">
+          <img class="ac" src="images/cottonish-plus/021.svg" alt="Bright Cottonish Plus crochet yarn ball" loading="lazy" width="900" height="900">
+          <img class="ac" src="images/cottonish-super-plus/012.svg" alt="Bright Cottonish Super Plus crochet yarn ball" loading="lazy" width="900" height="900">
+          <img class="ac" src="images/cotton-crochet/012.svg" alt="Bright cotton crochet yarn ball" loading="lazy" width="900" height="900">
+          <img class="ac" src="images/sewing-thread/004.svg" alt="Bright sewing thread cone" loading="lazy" width="900" height="900">
+        </div>
+      </div>
     </div>
   </section>
 
@@ -336,10 +346,6 @@ html[lang="ar"] .modal-body .cat{letter-spacing:0;font-size:12px}
 <footer>
   <div class="wrap footer-in">
     <span data-i18n="footer1">Bright Yarns &#8212; Egypt</span>
-    <div class="social-links" aria-label="Bright on social media">
-      <a class="ig" href="https://www.instagram.com/bright_for_threads__yarns" target="_blank" rel="noopener" aria-label="Bright on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.1" cy="6.9" r="1.15" fill="currentColor" stroke="none"/></svg><span data-i18n="socialIg">Instagram</span></a>
-      <a class="fb" href="https://www.facebook.com/M.D.P.Egypt" target="_blank" rel="noopener" aria-label="Bright on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.4h2.5l.4-2.9h-2.9V9.3c0-.84.24-1.42 1.46-1.42h1.56V5.3c-.27-.04-1.2-.12-2.29-.12-2.27 0-3.83 1.39-3.83 3.94v2.08H8v2.9h2.51v7.4z"/></svg><span data-i18n="socialFb">Facebook</span></a>
-    </div>
     <span data-i18n="footer2">Product catalog</span>
   </div>
 </footer>
@@ -670,6 +676,22 @@ fetch("products.json?v="+Date.now()).then(function(r){return r.json();}).then(fu
   PRODUCTS=d.products||[];
   renderChips(); renderGrid();
 }).catch(function(){ document.getElementById("empty").style.display="block"; });
+</script>
+<script>
+/* صور المنتجات في قسم «عن برايت» بتتقلب لوحدها كل 4 ثواني، وبتقف لو المستخدم طالب تقليل حركة */
+(function(){
+  var box=document.getElementById("aboutCarousel"); if(!box) return;
+  var imgs=[].slice.call(box.querySelectorAll("img.ac")); if(imgs.length<2) return;
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var i=0, timer=null;
+  function step(){ i=(i+1)%imgs.length; for(var k=0;k<imgs.length;k++) imgs[k].classList.toggle("on", k===i); }
+  function start(){ if(!timer) timer=setInterval(step,4000); }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  start();
+  document.addEventListener("visibilitychange", function(){ if(document.hidden) stop(); else start(); });
+  box.addEventListener("mouseenter", stop);
+  box.addEventListener("mouseleave", start);
+})();
 </script>
 </body>
 </html>
