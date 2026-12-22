@@ -1599,8 +1599,12 @@
     {
       "id": 3,
       "cat": "cottonish",
-      "img": "images/cottonish-plus/021.svg",
+      "img": "images/cottonish-plus/S505.svg",
       "imgs": [
+        {
+          "src": "images/cottonish-plus/S505.svg",
+          "code": "S505"
+        },
         {
           "src": "images/cottonish-plus/021.svg",
           "code": "021"
@@ -1672,10 +1676,6 @@
         {
           "src": "images/cottonish-plus/S501.svg",
           "code": "S501"
-        },
-        {
-          "src": "images/cottonish-plus/S505.svg",
-          "code": "S505"
         },
         {
           "src": "images/cottonish-plus/S507.svg",
